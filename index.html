@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn thi Chính trị</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, exam-room focused, encouraging but not playful
+   IDEA: a printed multiple-choice exam paper with its bubble answer sheet
+   PICTURE: the live answer sheet (bubble grid) beside the questions; on results, a stamped score
+   COLOUR and TYPE: paper white, ink #1a1714, seal red #b3171d accent, muted grey rules; Be Vietnam Pro + Noto Serif for question text
+   LAYOUT: home = title + set grid; exam = question column + sticky answer sheet; stacks under 860px */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4ef,#141210);--paper:light-dark(#fffefb,#1d1a17);--ink:light-dark(#1a1714,#ece7df);
+--mute:light-dark(#6d665c,#a39b8f);--rule:light-dark(#e2ddd3,#36312b);--red:light-dark(#b3171d,#ef5a52);
+--redbg:light-dark(#fbe9e8,#3a1715);--ok:light-dark(#1f6b3a,#6cc98c);--okbg:light-dark(#e5f3ea,#16301f);
+--warn:light-dark(#8a5a00,#e3b04b);--warnbg:light-dark(#fbf1dc,#33280f);--sel:light-dark(#1a1714,#ece7df)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,.opt:focus-within{outline:2px solid var(--red);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px;text-wrap:balance;font-weight:800;letter-spacing:-.02em}
+h2{font-size:22px;margin:0 0 12px}
+.lead{color:var(--mute);max-width:62ch;margin:0}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:28px}
+.facts{display:flex;gap:24px;flex-wrap:wrap;margin-top:18px}
+.facts b{display:block;font-size:28px;line-height:1.1}.facts span{color:var(--mute);font-size:14px}
+.actions{display:grid;gap:10px}
+.btn{border:1.5px solid var(--ink);background:var(--paper);border-radius:10px;padding:12px 16px;min-height:44px;text-align:left;font-weight:600}
+.btn small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}.btn.primary small{color:#ffe4e2}
+.btn:disabled{opacity:.45;cursor:default}
+.sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.set{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:14px;text-align:left;min-height:96px;display:flex;flex-direction:column;gap:4px;transition:border-color .15s}
+.set:hover{border-color:var(--ink)}
+.set b{font-size:18px}.set .s{font-size:13px;color:var(--mute)}
+.set .best{margin-top:auto;font-weight:700;font-size:15px}
+.best.good{color:var(--ok)}.best.bad{color:var(--red)}
+.lessons{display:grid;gap:8px;margin-top:8px}
+.lessons button{display:flex;justify-content:space-between;gap:12px;background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:10px 14px;min-height:44px;text-align:left}
+.lessons button span:last-child{color:var(--mute);white-space:nowrap;font-size:14px}
+section{margin-top:36px}
+/* exam */
+.bar{position:sticky;top:0;z-index:5;background:var(--ink);color:var(--paper)}
+.bar .in{max-width:1180px;margin:0 auto;padding:10px max(4vw,16px);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.bar .t{font-weight:600;flex:1 1 200px}
+.timer{font:800 26px/1 "Be Vietnam Pro";font-variant-numeric:tabular-nums;white-space:nowrap}
+.timer.low{color:#ff8a80}
+.bar .btn{background:var(--red);border-color:var(--red);color:#fff;padding:8px 16px}
+.bar .ghost{background:transparent;border-color:var(--paper);color:var(--paper)}
+.exam{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:start}
+.q{background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:18px 20px;margin-bottom:14px;scroll-margin-top:80px}
+.q h3{font:600 17px/1.5 "Noto Serif",Georgia,serif;margin:0 0 12px;display:flex;gap:10px}
+.q h3 .n{flex:none;font-family:"Be Vietnam Pro";color:var(--red);font-weight:800}
+.tag{font-size:12px;color:var(--mute);margin:-6px 0 10px}
+.opt{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-radius:8px;cursor:pointer;border:1px solid transparent}
+.opt:hover{background:var(--bg)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.bub{flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--mute);display:grid;place-items:center;font-weight:700;font-size:13px}
+.opt input:checked+.bub{background:var(--sel);border-color:var(--sel);color:var(--paper)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}.opt.right .bub{border-color:var(--ok);color:var(--ok)}
+.opt.wrong{background:var(--redbg);border-color:var(--red)}
+.opt.right input:checked+.bub{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.wrong input:checked+.bub{background:var(--red);border-color:var(--red);color:#fff}
+.sheet{position:sticky;top:76px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.sheet p{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.grid button{aspect-ratio:1;border:1.5px solid var(--rule);background:transparent;border-radius:50%;font-size:13px;font-weight:600;padding:0;min-width:0}
+.grid button.done{background:var(--sel);color:var(--paper);border-color:var(--sel)}
+.grid button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.grid button.no{background:var(--red);border-color:var(--red);color:#fff}
+.grid button.skip{border-style:dashed;border-color:var(--red);color:var(--red)}
+.exp{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--bg);font-size:15px}
+.exp b{color:var(--ok)}
+.low{display:inline-block;margin-top:6px;font-size:13px;color:var(--warn);background:var(--warnbg);padding:2px 8px;border-radius:6px}
+/* results */
+.result{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:center;background:var(--paper);border:1px solid var(--rule);border-radius:16px;padding:clamp(20px,4vw,36px);margin-bottom:24px}
+.stamp{width:170px;height:170px;border-radius:50%;border:5px double var(--red);color:var(--red);display:grid;place-items:center;text-align:center;transform:rotate(-8deg)}
+.stamp b{font-size:58px;line-height:1;display:block}.stamp span{font-size:13px;font-weight:600}
+.stamp.pass{border-color:var(--ok);color:var(--ok)}
+.rows{display:grid;gap:6px;margin-top:14px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 120px 48px;gap:10px;align-items:center;font-size:14px}
+.meter{height:8px;background:var(--rule);border-radius:4px;overflow:hidden}.meter i{display:block;height:100%;background:var(--ok)}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.filters button{border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:8px 14px;min-height:40px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.modal{position:fixed;inset:0;background:rgb(0 0 0/.45);display:grid;place-items:center;padding:16px;z-index:10}
+.modal>div{background:var(--paper);border-radius:14px;padding:24px;max-width:420px;width:100%}
+.modal .acts{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.note{font-size:13px;color:var(--mute);margin-top:28px}
+@media(max-width:860px){.exam{grid-template-columns:minmax(0,1fr)}.sheet{position:static;order:-1}.grid{grid-template-columns:repeat(10,1fr)}.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.result{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.rows{text-align:left;width:100%}.row{grid-template-columns:minmax(0,1fr) 70px 44px}.q{padding:14px}.grid{grid-template-columns:repeat(6,1fr)}.timer{font-size:22px}}
+@media(prefers-reduced-motion:no-preference){.stamp{animation:st .35s ease-out}@keyframes st{from{transform:rotate(-20deg) scale(1.6);opacity:0}}}
+</style>
+</head>
+<body>
+<div id="app"><div class="wrap"><h1>Ôn thi Giáo dục chính trị</h1><p class="lead">Đang tải bộ câu hỏi…</p></div></div>
+<script src="data.js"></script>
+<script>
+{
+const D=window.QUIZ, Q=D.qs, L=D.lessons, PER=30, SECS=15*60;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem('ctq_'+k);return v?JSON.parse(v):d}catch{return d}},set(k,v){try{localStorage.setItem('ctq_'+k,JSON.stringify(v))}catch{}}};
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function shuffle(a,r=Math.random){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+// Fixed sets: shuffle within each lesson, spread lessons evenly, cut into blocks of 30
+const SETS=(()=>{const r=rng(20261204),keyed=[];
+  for(let b=1;b<=L.length;b++){const ids=shuffle(Q.filter(q=>q.bai===b).map(q=>q.id),r);ids.forEach((id,i)=>keyed.push([(i+r())/ids.length,id]))}
+  const order=keyed.sort((a,b)=>a[0]-b[0]).map(x=>x[1]),sets=[];
+  for(let i=0;i<order.length;i+=PER)sets.push(order.slice(i,i+PER));
+  const last=sets[sets.length-1];if(last.length<PER){const pool=shuffle(order.filter(id=>!last.includes(id)),r);last.push(...pool.slice(0,PER-last.length))}
+  return sets})();
+let S=null,tick=null;
+function home(){
+  clearInterval(tick);S=null;const best=store.get('best',{}),wrong=store.get('wrong',[]);
+  $('#app').innerHTML=`<div class="wrap">
+  <div class="hero"><div><h1>Ôn thi Giáo dục chính trị</h1>
+  <p class="lead">Bộ test ${Q.length} câu trắc nghiệm, chia thành ${SETS.length} đề, mỗi đề ${PER} câu làm trong 15 phút. Nộp bài để được chấm điểm và xem giải thích từng câu.</p>
+  <div class="facts"><div><b>${Q.length}</b><span>câu hỏi</span></div><div><b>${SETS.length}</b><span>đề cố định</span></div><div><b>${Object.keys(best).length}/${SETS.length}</b><span>đề đã làm</span></div></div></div>
+  <div class="actions"><button class="btn primary" data-go="rand">Đề ngẫu nhiên<small>30 câu bất kỳ trong toàn bộ ngân hàng</small></button>
+  <button class="btn" data-go="wrong" ${wrong.length?'':'disabled'}>Ôn lại câu đã sai<small>${wrong.length?`${wrong.length} câu trong sổ, lấy tối đa 30`:'Chưa có câu sai nào'}</small></button></div></div>
+  <h2>Chọn đề</h2><div class="sets">${SETS.map((s,i)=>{const b=best[i];return`<button class="set" data-set="${i}"><b>Đề ${i+1}</b><span class="s">${PER} câu · 15 phút</span>${b!=null?`<span class="best ${b>=5?'good':'bad'}">Cao nhất ${b.toFixed(1)}/10</span>`:'<span class="best s">Chưa làm</span>'}</button>`}).join('')}</div>
+  <section><h2>Luyện theo bài</h2><p class="lead">Mỗi lượt lấy ngẫu nhiên tối đa 30 câu của một bài, vẫn tính giờ 15 phút.</p>
+  <div class="lessons">${L.map((n,i)=>`<button data-les="${i+1}"><span>${esc(n)}</span><span>${Q.filter(q=>q.bai===i+1).length} câu</span></button>`).join('')}</div></section>
+  <p class="note">Đáp án do Claude tổng hợp vì file gốc không kèm đáp án; những câu có độ tin cậy thấp được đánh dấu khi xem lại. Lịch sử điểm chỉ lưu trên trình duyệt này.</p></div>`;
+  $('#app').onclick=e=>{const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.set!=null)start(SETS[+t.dataset.set],'Đề '+(+t.dataset.set+1),+t.dataset.set);
+    else if(t.dataset.go==='rand')start(shuffle(Q.map(q=>q.id)).slice(0,PER),'Đề ngẫu nhiên');
+    else if(t.dataset.go==='wrong')start(shuffle(store.get('wrong',[])).slice(0,PER),'Ôn câu sai');
+    else if(t.dataset.les)start(shuffle(Q.filter(q=>q.bai===+t.dataset.les).map(q=>q.id)).slice(0,PER),L[t.dataset.les-1].split(':')[0]+' – luyện tập')};
+  scrollTo(0,0)}
+function qHTML(id,i,done){const q=Q[id],ch=S.ans[i];
+  return`<div class="q" id="q${i}"><h3><span class="n">${i+1}.</span><span>${esc(q.q)}</span></h3><div class="tag">${esc(L[q.bai-1].split(':')[0])}</div>
+  ${'ABCD'.split('').filter(k=>q.opts[k]!=null).map(k=>{let c='';if(done){if(k===q.a)c='right';else if(k===ch)c='wrong'}
+   return`<label class="opt ${c}"><input type="radio" name="r${i}" value="${k}" ${ch===k?'checked':''} ${done?'disabled':''}><span class="bub">${k}</span><span>${esc(q.opts[k])}</span></label>`}).join('')}
+  ${done?`<div class="exp">${ch?'':'<span style="color:var(--red)">Bỏ trống. </span>'}Đáp án đúng: <b>${q.a}</b>${q.e?' — '+esc(q.e):''}${q.c==='low'?'<br><span class="low">Đáp án tham khảo, độ tin cậy thấp — nên đối chiếu giáo trình</span>':''}</div>`:''}</div>`}
+function sheet(done){return S.ids.map((id,i)=>{let c='';if(done)c=!S.ans[i]?'skip':S.ans[i]===Q[id].a?'ok':'no';else if(S.ans[i])c='done';return`<button class="${c}" data-jump="${i}" aria-label="Câu ${i+1}">${i+1}</button>`}).join('')}
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function start(ids,title,setIdx){
+  S={ids,title,setIdx,ans:Array(ids.length).fill(null),end:Date.now()+SECS*1000,t0:Date.now()};
+  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(title)} · ${ids.length} câu</span><span class="timer" id="tm">${fmt(SECS)}</span>
+  <button class="btn ghost" data-act="quit">Thoát</button><button class="btn" data-act="submit">Nộp bài</button></div></div>
+  <div class="wrap exam"><div>${ids.map((id,i)=>qHTML(id,i,false)).join('')}<button class="btn primary" data-act="submit" style="width:100%;text-align:center">Nộp bài</button></div>
+  <aside class="sheet"><p id="cnt">Đã làm 0/${ids.length}</p><div class="grid" id="grid">${sheet(false)}</div></aside></div>`;
+  $('#app').onchange=e=>{if(e.target.type!=='radio')return;S.ans[+e.target.name.slice(1)]=e.target.value;$('#grid').innerHTML=sheet(false);$('#cnt').textContent=`Đã làm ${S.ans.filter(Boolean).length}/${ids.length}`};
+  $('#app').onclick=e=>{const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.jump!=null)$('#q'+t.dataset.jump).scrollIntoView({behavior:'smooth'});
+    else if(t.dataset.act==='submit'){const left=S.ans.filter(a=>!a).length;confirmBox(left?`Bạn còn ${left} câu chưa làm. Vẫn nộp bài?`:'Nộp bài và xem kết quả?','Nộp bài',finish)}
+    else if(t.dataset.act==='quit')confirmBox('Thoát sẽ huỷ bài đang làm. Thoát?','Thoát',home)};
+  clearInterval(tick);tick=setInterval(()=>{const s=Math.max(0,Math.round((S.end-Date.now())/1000)),el=$('#tm');if(!el)return;el.textContent=fmt(s);el.classList.toggle('low',s<=60);if(s<=0)finish(true)},500);
+  scrollTo(0,0)}
+function confirmBox(msg,ok,fn){const m=document.createElement('div');m.className='modal';
+  m.innerHTML=`<div role="dialog" aria-modal="true"><p style="margin:0">${esc(msg)}</p><div class="acts"><button class="btn" data-x>Huỷ</button><button class="btn primary" data-y>${esc(ok)}</button></div></div>`;
+  document.body.append(m);m.querySelector('[data-y]').focus();
+  m.onclick=e=>{if(e.target.closest('[data-y]')){m.remove();fn()}else if(e.target===m||e.target.closest('[data-x]'))m.remove()}}
+function finish(timeout){
+  clearInterval(tick);document.querySelectorAll('.modal').forEach(m=>m.remove());
+  const n=S.ids.length,right=S.ids.filter((id,i)=>S.ans[i]===Q[id].a).length,score=Math.round(right/n*100)/10,used=Math.min(SECS,Math.round((Date.now()-S.t0)/1000));
+  if(S.setIdx!=null){const b=store.get('best',{});b[S.setIdx]=Math.max(b[S.setIdx]??0,score);store.set('best',b)}
+  const w=new Set(store.get('wrong',[]));S.ids.forEach((id,i)=>S.ans[i]===Q[id].a?w.delete(id):w.add(id));store.set('wrong',[...w]);
+  const by={};S.ids.forEach((id,i)=>{const b=Q[id].bai;by[b]??=[0,0];by[b][1]++;if(S.ans[i]===Q[id].a)by[b][0]++});
+  const skipped=S.ans.filter(a=>!a).length;
+  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(S.title)} · Kết quả</span><button class="btn ghost" data-act="home">Về trang chính</button><button class="btn" data-act="again">Làm lại đề này</button></div></div>
+  <div class="wrap"><div class="result"><div class="stamp ${score>=5?'pass':''}"><div><b>${score.toFixed(1)}</b><span>điểm / 10</span></div></div>
+  <div><h1 style="font-size:clamp(28px,4vw,40px)">${score>=8?'Rất tốt!':score>=5?'Đạt yêu cầu':'Cần ôn thêm'}</h1>
+  <p class="lead">Đúng ${right}/${n} câu · sai ${n-right-skipped} · bỏ trống ${skipped} · thời gian ${fmt(used)}${timeout===true?' (hết giờ, tự nộp)':''}</p>
+  <div class="rows">${Object.keys(by).sort((a,b)=>a-b).map(b=>`<div class="row"><span>${esc(L[b-1])}</span><span class="meter"><i style="width:${by[b][0]/by[b][1]*100}%"></i></span><span>${by[b][0]}/${by[b][1]}</span></div>`).join('')}</div></div></div>
+  <div class="exam"><div><div class="filters"><button data-f="all" aria-pressed="true">Tất cả</button><button data-f="bad" aria-pressed="false">Sai và bỏ trống (${n-right})</button></div><div id="rv"></div></div>
+  <aside class="sheet"><p>Xanh: đúng · Đỏ: sai · Viền: bỏ trống</p><div class="grid">${sheet(true)}</div></aside></div></div>`;
+  const rv=f=>{$('#rv').innerHTML=S.ids.map((id,i)=>f==='bad'&&S.ans[i]===Q[id].a?'':qHTML(id,i,true)).join('')||'<p class="lead">Không có câu sai. Tuyệt vời!</p>'};rv('all');
+  $('#app').onchange=null;
+  $('#app').onclick=e=>{const t=e.target.closest('button');if(!t)return;
+    if(t.dataset.f){document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===t));rv(t.dataset.f)}
+    else if(t.dataset.jump!=null){const el=$('#q'+t.dataset.jump);if(!el){document.querySelector('[data-f=all]').click()}$('#q'+t.dataset.jump).scrollIntoView({behavior:'smooth'})}
+    else if(t.dataset.act==='home')home();else if(t.dataset.act==='again')start(S.ids,S.title,S.setIdx)};
+  scrollTo(0,0)}
+if(!D){$('#app').innerHTML='<div class="wrap"><p>Không tải được dữ liệu câu hỏi (data.js).</p></div>'}else home();
+}
+</script>
+</body>
+</html>

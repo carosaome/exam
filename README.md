@@ -5,7 +5,7 @@ Trang web tĩnh để luyện đề trắc nghiệm, có bấm giờ, chấm đi
 | Trang | Môn | Ngân hàng | Mỗi đề |
 |---|---|---|---|
 | `index.html` | Giáo dục chính trị | 576 câu, 20 đề | 30 câu / 15 phút |
-| `y-co-so.html` | Y cơ sở | 851 câu, 11 đề | 80 câu / 60 phút |
+| `y-co-so.html` | Y cơ sở | 851 câu, 11 đề | 80 câu / 30 phút |
 
 ## Chạy
 

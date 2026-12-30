@@ -20,6 +20,7 @@ python3 -m http.server 5178
 - `app.js`, `style.css`: phần dùng chung. Mỗi trang đặt cấu hình trong `window.CFG` (số câu, số phút, tiền tố lưu trữ).
 - `data.js`, `y-co-so-data.js`: câu hỏi, đáp án, giải thích. `"c":"low"` là câu nên đối chiếu giáo trình.
 - `y-co-so-learn.js`: 236 thẻ "Hiểu bài" (cơ chế, so sánh, tình huống, nguồn), mỗi thẻ nối với các câu hỏi liên quan.
+- `viz.js`: bộ vẽ sơ đồ (dòng chảy, vòng lặp, lớp, cây, so sánh, thang số, cảnh SVG). `y-co-so-viz.js`: sơ đồ và câu chốt của từng thẻ.
 - `img/`: hình của các câu giải phẫu; `img/sang/` là bản tăng tương phản để thấy mũi tên. `y-co-so.txt`: bản text của đề Y cơ sở.
 
 ## Ghi chú

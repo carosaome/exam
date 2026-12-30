@@ -51,7 +51,7 @@ function home(){
   <button class="btn" data-go="edit">Sửa đáp án<small>${Object.keys(store.get('fix',{})).length} câu đã sửa · xem câu cần kiểm tra</small></button>
   <button class="btn" data-go="wrong" ${wrong.length?'':'disabled'}>Ôn lại câu đã sai<small>${wrong.length?`${wrong.length} câu trong sổ, lấy tối đa ${PER}`:'Chưa có câu sai nào'}</small></button></div></div>
   <h2>Chọn đề</h2><div class="sets">${SETS.map((s,i)=>{const b=best[i];return`<button class="set" data-set="${i}"><b>Đề ${i+1}</b><span class="s">${PER} câu · ${C.mins} phút</span>${b!=null?`<span class="best ${b>=5?'good':'bad'}">Cao nhất ${b.toFixed(1)}/10</span>`:'<span class="best s">Chưa làm</span>'}</button>`}).join('')}</div>
-  ${LN.length?`<section><h2>Hiểu bài</h2><p class="lead">Mỗi bài là một loạt thẻ ngắn: vì sao nó hoạt động như vậy, hỏng thì ra sao, gặp ở đâu khi đi lâm sàng, chỗ nào dễ nhầm. Đọc xong một thẻ có thể làm ngay các câu liên quan.</p>
+  ${LN.length?`<section><h2>Hiểu bài</h2><p class="lead">Học bằng sơ đồ: chạm vào từng phần để xem, che nhãn để tự nhớ lại, rồi làm ngay các câu liên quan.</p>
   <div class="lessons">${LN.map(l=>{const n=l.cards.filter(c=>store.get('hieu',[]).includes(c.id)).length;return`<button data-learn="${l.bai}"><span>${esc(L[l.bai-1])}</span><span>${n?`đã hiểu ${n}/${l.cards.length}`:`${l.cards.length} thẻ`}</span></button>`}).join('')}</div></section>`:''}
   <section><h2>Luyện theo bài</h2><p class="lead">Mỗi lượt lấy ngẫu nhiên tối đa ${PER} câu của một bài, vẫn tính giờ ${C.mins} phút.</p>
   <div class="lessons">${L.map((n,i)=>`<button data-les="${i+1}"><span>${esc(n)}</span><span>${Q.filter(q=>q.bai===i+1).length} câu</span></button>`).join('')}</div></section>
@@ -93,25 +93,40 @@ function cardBody(c){return`<p>${esc(c.body)}</p>${c.steps?`<ol class="steps">${
   ${c.table?`<div class="tbl"><table><thead><tr>${c.table.head.map(x=>`<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${c.table.rows.map(w=>`<tr>${w.map((x,i)=>i?`<td>${esc(x)}</td>`:`<th scope="row">${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`:''}
   ${c.case?`<div class="case"><b>Tình huống</b>${esc(c.case)}</div>`:''}${c.tip?`<p class="tip"><b>Dễ nhầm / dễ nhớ:</b> ${esc(c.tip)}</p>`:''}
   ${c.ask?`<details class="ask"><summary>Thử nghĩ: ${esc(c.ask.q)}</summary><p>${esc(c.ask.a)}</p></details>`:''}${c.src.length?`<div class="src">Nguồn: ${links(c.src)}</div>`:''}`}
-const inline=c=>`<details class="deep"><summary>Hiểu sâu hơn: ${esc(c.t)}</summary><div>${cardBody(c)}</div></details>`;
+const inline=c=>`<details class="deep" data-c="${c.id}"><summary>Hiểu sâu hơn: ${esc(c.t)}</summary><div></div></details>`;
 function deep(q){return(byQ[q.id]||[]).slice(0,2).map(inline).join('')}
-function learn(b){
-  clearInterval(tick);S=null;const l=LN.find(x=>x.bai===b),i=LN.indexOf(l),known=new Set(store.get('hieu',[]));
-  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">Hiểu bài · <span id="kn"></span></span><button class="btn ghost" data-act="home">Về trang chính</button><button class="btn" data-les="${b}">Luyện bài này</button></div></div>
-  <div class="wrap study"><h1 style="font-size:clamp(28px,4vw,40px)">${esc(L[b-1])}</h1><p class="big">${esc(l.big)}</p><p class="lead"><b>Gặp ở đâu:</b> ${esc(l.why)}</p>
-  <nav class="toc" aria-label="Các thẻ trong bài">${l.cards.map((c,j)=>`<button data-card="${j}">${j+1}. ${esc(c.t)}</button>`).join('')}</nav>
-  ${l.cards.map((c,j)=>`<article class="card" id="c${j}"><div class="kind">${KIND[c.kind]||'Kiến thức'}</div><h2>${esc(c.t)}</h2>${cardBody(c)}
-   <div class="filters"><button data-know="${c.id}" aria-pressed="${known.has(c.id)}">Đã hiểu</button><button data-try="${j}">Làm ${c.qs.length} câu liên quan</button></div></article>`).join('')}
-  <div class="filters">${i>0?`<button data-learn="${LN[i-1].bai}">← ${esc(L[LN[i-1].bai-1].split(':')[0])}</button>`:''}${LN[i+1]?`<button data-learn="${LN[i+1].bai}">${esc(L[LN[i+1].bai-1].split(':')[0])} →</button>`:''}</div></div>`;
-  const count=()=>$('#kn').textContent=`đã hiểu ${l.cards.filter(c=>known.has(c.id)).length}/${l.cards.length} thẻ`;count();
+const vz=c=>(window.VIZ||{})[c.id],pic=c=>window.vizHTML?vizHTML(vz(c)?.v||vizAuto(c)):'';
+// Lesson deck: slide 0 is the map of the lesson, then one card per slide
+let deckKey=null;
+function learn(b,at=0){
+  clearInterval(tick);S=null;const l=LN.find(x=>x.bai===b),i=LN.indexOf(l),n=l.cards.length,known=new Set(store.get('hieu',[])),c=l.cards[at-1],z=c&&vz(c),v=c&&(z?.v||vizAuto(c));
+  const cnt=l.cards.filter(c=>known.has(c.id)).length;
+  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(L[b-1].split(':')[0])} · đã hiểu ${cnt}/${n} thẻ</span><button class="btn ghost" data-act="home">Về trang chính</button><button class="btn" data-les="${b}">Luyện bài này</button></div></div>
+  <div class="wrap deck"><nav class="prog" aria-label="Các thẻ trong bài">${[0,...l.cards].map((x,j)=>`<button data-at="${j}" class="${j&&known.has(x.id)?'kn':''}" aria-current="${j===at}" aria-label="${j?'Thẻ '+j+': '+esc(x.t):'Bản đồ bài'}"></button>`).join('')}</nav>
+  ${!c?`<div class="slide"><h1 style="font-size:clamp(28px,4vw,40px)">${esc(L[b-1])}</h1><p class="keyl">${esc(l.big)}</p><p class="lead"><b>Gặp ở đâu:</b> ${esc(l.why)}</p>
+    <div class="cover">${l.cards.map((x,j)=>`<button data-at="${j+1}" class="${known.has(x.id)?'kn':''}"><i>${j+1}</i><span>${esc(x.t)}</span></button>`).join('')}</div></div>`
+  :`<article class="slide"><div class="kind">${KIND[c.kind]||'Kiến thức'} · ${at}/${n}</div><h2>${esc(c.t)}</h2>${pic(c)}
+    ${v?`<div class="vtools"><button data-hide aria-pressed="false">Che nhãn để tự nhớ</button><button data-try="${at-1}">Làm ${c.qs.length} câu liên quan</button></div>`:`<div class="vtools"><button data-try="${at-1}">Làm ${c.qs.length} câu liên quan</button></div>`}
+    <p class="keyl">${esc(z?.key||c.body.split(/(?<=[.!?])\s/)[0])}</p>
+    ${c.ask?`<details class="ask"><summary>Thử nghĩ: ${esc(c.ask.q)}</summary><p>${esc(c.ask.a)}</p></details>`:''}
+    ${c.case?`<details class="deep"><summary>Tình huống thực tế</summary><div><p>${esc(c.case)}</p></div></details>`:''}
+    <details class="deep"><summary>Đọc kỹ hơn</summary><div>${cardBody({...c,ask:null,case:null})}</div></details></article>`}
+  <div class="nav"><button data-at="${at-1}" ${at?'':'disabled'}>← Trước</button>${at<n?`<button class="go" data-at="${at+1}" ${c?`data-ok="${c.id}"`:''}>${c?'Đã hiểu, tiếp →':'Bắt đầu →'}</button>`:`<button class="go" data-ok="${c.id}" data-learn="${LN[i+1]?LN[i+1].bai:0}">${LN[i+1]?'Xong, sang '+esc(L[LN[i+1].bai-1].split(':')[0])+' →':'Xong bài cuối'}</button>`}</div></div>`;
+  const ok=id=>{if(id){known.add(id);store.set('hieu',[...known])}},go=j=>{if(j>=0&&j<=n)learn(b,j)};
   $('#app').onchange=null;
   $('#app').onclick=e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
-    if(d.know){known.has(d.know)?known.delete(d.know):known.add(d.know);store.set('hieu',[...known]);t.setAttribute('aria-pressed',known.has(d.know));count()}
-    else if(d.card)$('#c'+d.card).scrollIntoView({behavior:'smooth'});
-    else if(d.try){const c=l.cards[d.try];start(shuffle(c.qs).slice(0,PER),c.t,null,Math.min(PER,c.qs.length)*60,()=>learn(b))}
-    else if(d.les)start(shuffle(Q.filter(q=>q.bai===b).map(q=>q.id)).slice(0,PER),L[b-1].split(':')[0]+' – luyện tập',null,SECS,()=>learn(b));
-    else if(d.learn)learn(+d.learn);else if(d.act==='home')home()};
+    if(d.hide!=null){const f=$('.viz'),on=f.classList.toggle('hide');f.querySelectorAll('.show').forEach(x=>x.classList.remove('show'));t.setAttribute('aria-pressed',on);f.querySelector('figcaption').textContent=on?'Đoán từng nhãn rồi chạm để kiểm tra.':''}
+    else if(d.at!=null){ok(d.ok);go(+d.at)}
+    else if(d.learn!=null){ok(d.ok);+d.learn?learn(+d.learn):home()}
+    else if(d.try){start(shuffle(c.qs).slice(0,PER),c.t,null,Math.min(PER,c.qs.length)*60,()=>learn(b,at))}
+    else if(d.les)start(shuffle(Q.filter(q=>q.bai===b).map(q=>q.id)).slice(0,PER),L[b-1].split(':')[0]+' – luyện tập',null,SECS,()=>learn(b,at));
+    else if(d.act==='home')home()};
+  deckKey=e=>{if(!$('.deck')||$('.modal')||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==='ArrowRight')go(at+1);else if(e.key==='ArrowLeft')go(at-1)};
   scrollTo(0,0)}
+document.addEventListener('keydown',e=>deckKey&&deckKey(e));
+if(window.vizBind)vizBind(document);
+// Fill inline study cards only when opened: a result page can hold more than a hundred
+document.addEventListener('toggle',e=>{const d=e.target;if(d.open&&d.dataset&&d.dataset.c){const c=CARDS.find(c=>c.id===d.dataset.c);d.lastElementChild.innerHTML=pic(c)+cardBody(c);delete d.dataset.c}},true);
 function fixRow(q,ch){return`${ch&&ch!==q.a&&cur(q)!==ch?`<button class="mine" data-fix="${q.id}:${ch}">Đáp án của tôi (${ch}) mới đúng — sửa lại</button>`:''}<div class="fix"><span>Sửa đáp án đúng:</span>${keys(q).map(k=>`<button data-fix="${q.id}:${k}" aria-pressed="${cur(q)===k}" class="${P[q.id]===k?'pending':''}">${k}</button>`).join('')}</div>`}
 function sheet(done){return S.ids.map((id,i)=>{let c='';if(done)c=!S.ans[i]?'skip':S.ans[i]===Q[id].a?'ok':'no';else if(S.ans[i])c='done';return`<button class="${c}" data-jump="${i}" aria-label="Câu ${i+1}">${i+1}</button>`}).join('')}
 function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}

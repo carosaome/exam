@@ -1,8 +1,10 @@
 {
 // Shared quiz engine. Each page sets window.QUIZ (data) and window.CFG:
 // {key: localStorage prefix, app: backup id, title, per, mins, seed, note, other:{href,label}}
+// Optional window.LEARN: [{bai,big,why,cards:[{id,t,kind,body,steps,table,case,tip,ask,src,qs}]}]
 const C=window.CFG, D=window.QUIZ||{qs:[],lessons:[]}, Q=D.qs, L=D.lessons, PER=C.per, SECS=C.mins*60;
 const keys=q=>'ABCDE'.split('').filter(k=>q.opts[k]!=null);
+const LN=window.LEARN||[],CARDS=LN.flatMap(l=>l.cards),byQ={};CARDS.forEach(c=>c.qs.forEach(id=>(byQ[id]??=[]).push(c)));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{const v=localStorage.getItem(C.key+k);return v?JSON.parse(v):d}catch{return d}},set(k,v){try{localStorage.setItem(C.key+k,JSON.stringify(v))}catch{}}};
@@ -16,15 +18,17 @@ const cur=q=>P[q.id]??q.a;
 function pend(id,k){if(k===Q[id].a)delete P[id];else P[id]=k}
 function saveP(){for(const[id,k]of Object.entries(P))setFix(+id,k);P={}}
 // Backup: export/import best scores, wrong list and answer corrections
-function backup(){return{app:C.app,v:1,ngay:new Date().toLocaleString('vi-VN'),best:store.get('best',{}),wrong:store.get('wrong',[]),fix:store.get('fix',{})}}
+function backup(){return{app:C.app,v:1,ngay:new Date().toLocaleString('vi-VN'),best:store.get('best',{}),wrong:store.get('wrong',[]),fix:store.get('fix',{}),hieu:store.get('hieu',[])}}
 function readBackup(txt){const o=JSON.parse(txt);if(!o||typeof o!=='object'||(o.app&&o.app!==C.app))throw 0;
-  const r={best:{},wrong:[],fix:{}},isFull=o.app===C.app;
+  const r={best:{},wrong:[],fix:{},hieu:[]},isFull=o.app===C.app;
   for(const[k,v]of Object.entries(isFull?o.best||{}:{}))if(SETS[+k]&&typeof v==='number')r.best[k]=Math.min(10,Math.max(0,v));
   for(const id of isFull&&Array.isArray(o.wrong)?o.wrong:[])if(Q[+id])r.wrong.push(+id);
+  for(const id of isFull&&Array.isArray(o.hieu)?o.hieu:[])if(CARDS.some(c=>c.id===id))r.hieu.push(id);
   for(const[id,k]of Object.entries(isFull?o.fix||{}:o))if(Q[+id]&&Q[+id].opts[k]!=null)r.fix[id]=k;
   if(!isFull&&!Object.keys(r.fix).length)throw 0;return r}
 function applyBackup(r){const b=store.get('best',{});for(const[k,v]of Object.entries(r.best))b[k]=Math.max(b[k]??0,v);store.set('best',b);
   store.set('wrong',[...new Set([...store.get('wrong',[]),...r.wrong])]);
+  store.set('hieu',[...new Set([...store.get('hieu',[]),...r.hieu])]);
   const f=store.get('fix',{});for(const[id,k]of Object.entries(r.fix)){if(k===Q[+id].a0)delete f[id];else f[id]=k}store.set('fix',f);loadFix()}
 function savebar(){const n=Object.keys(P).length;return n?`<div class="savebar"><span>Đã chọn sửa ${n} câu — <b>chưa lưu</b></span><button class="btn ghost" data-act="cancel">Huỷ</button><button class="btn" data-act="save">Lưu</button></div>`:''}
 function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
@@ -47,9 +51,11 @@ function home(){
   <button class="btn" data-go="edit">Sửa đáp án<small>${Object.keys(store.get('fix',{})).length} câu đã sửa · xem câu cần kiểm tra</small></button>
   <button class="btn" data-go="wrong" ${wrong.length?'':'disabled'}>Ôn lại câu đã sai<small>${wrong.length?`${wrong.length} câu trong sổ, lấy tối đa ${PER}`:'Chưa có câu sai nào'}</small></button></div></div>
   <h2>Chọn đề</h2><div class="sets">${SETS.map((s,i)=>{const b=best[i];return`<button class="set" data-set="${i}"><b>Đề ${i+1}</b><span class="s">${PER} câu · ${C.mins} phút</span>${b!=null?`<span class="best ${b>=5?'good':'bad'}">Cao nhất ${b.toFixed(1)}/10</span>`:'<span class="best s">Chưa làm</span>'}</button>`}).join('')}</div>
+  ${LN.length?`<section><h2>Hiểu bài</h2><p class="lead">Mỗi bài là một loạt thẻ ngắn: vì sao nó hoạt động như vậy, hỏng thì ra sao, gặp ở đâu khi đi lâm sàng, chỗ nào dễ nhầm. Đọc xong một thẻ có thể làm ngay các câu liên quan.</p>
+  <div class="lessons">${LN.map(l=>{const n=l.cards.filter(c=>store.get('hieu',[]).includes(c.id)).length;return`<button data-learn="${l.bai}"><span>${esc(L[l.bai-1])}</span><span>${n?`đã hiểu ${n}/${l.cards.length}`:`${l.cards.length} thẻ`}</span></button>`}).join('')}</div></section>`:''}
   <section><h2>Luyện theo bài</h2><p class="lead">Mỗi lượt lấy ngẫu nhiên tối đa ${PER} câu của một bài, vẫn tính giờ ${C.mins} phút.</p>
   <div class="lessons">${L.map((n,i)=>`<button data-les="${i+1}"><span>${esc(n)}</span><span>${Q.filter(q=>q.bai===i+1).length} câu</span></button>`).join('')}</div></section>
-  <section id="sl"><h2>Sao lưu và chuyển máy</h2><p class="lead">Lưu điểm cao nhất, danh sách câu sai và đáp án đã sửa ra file (hoặc đoạn mã), rồi mở trên máy mới. Dữ liệu nhập vào được gộp với dữ liệu đang có, không xoá gì.</p>
+  <section id="sl"><h2>Sao lưu và chuyển máy</h2><p class="lead">Lưu điểm cao nhất, danh sách câu sai${LN.length?', thẻ đã hiểu':''} và đáp án đã sửa ra file (hoặc đoạn mã), rồi mở trên máy mới. Dữ liệu nhập vào được gộp với dữ liệu đang có, không xoá gì.</p>
   <div class="filters" style="margin-top:14px"><button data-bk="dl">Tải file sao lưu</button><button data-bk="copy">Sao chép mã</button><label class="filebtn">Mở file sao lưu<input type="file" id="bkf" accept=".json,application/json,text/plain"></label></div>
   <textarea id="bkt" rows="3" placeholder="Hoặc dán mã sao lưu vào đây rồi bấm Nhập"></textarea>
   <div class="filters" style="margin-top:8px"><button data-bk="paste">Nhập từ mã đã dán</button></div><p class="note" id="bkm" role="status"></p></section>
@@ -58,31 +64,60 @@ function home(){
     if(t.dataset.set!=null)start(SETS[+t.dataset.set],'Đề '+(+t.dataset.set+1),+t.dataset.set);
     else if(t.dataset.go==='rand')start(shuffle(Q.map(q=>q.id)).slice(0,PER),'Đề ngẫu nhiên');
     else if(t.dataset.go==='edit')editor();
+    else if(t.dataset.learn)learn(+t.dataset.learn);
     else if(t.dataset.bk)bk(t.dataset.bk);
     else if(t.dataset.go==='wrong')start(shuffle(store.get('wrong',[])).slice(0,PER),'Ôn câu sai');
     else if(t.dataset.les)start(shuffle(Q.filter(q=>q.bai===+t.dataset.les).map(q=>q.id)).slice(0,PER),L[t.dataset.les-1].split(':')[0]+' – luyện tập')};
   $('#bkf').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(txt=>doImport(txt)).finally(()=>e.target.value='')};
   scrollTo(0,0)}
-function bk(a){const msg=s=>$('#bkm').textContent=s,txt=JSON.stringify(backup());
+function bk(a){const msg=s=>{const m=$('#bkm');if(m)m.textContent=s},txt=JSON.stringify(backup());
   if(a==='dl'){try{const u=URL.createObjectURL(new Blob([txt],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download=`${C.app}-${new Date().toLocaleDateString('vi-VN').replace(/\//g,'-')}.json`;document.body.append(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000);msg('Đã tải file sao lưu. Nếu trình duyệt chặn tải xuống, dùng "Sao chép mã".')}catch{msg('Không tải được file — dùng "Sao chép mã".')}}
-  else if(a==='copy'){$('#bkt').value=txt;(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>msg('Đã sao chép mã sao lưu. Dán nó vào ô này trên máy mới.'),()=>{$('#bkt').select();msg('Mã đã hiện trong ô bên trên — chọn và copy thủ công.')})}
+  else if(a==='copy'){$('#bkt').value=txt;(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>msg('Đã sao chép mã sao lưu. Dán nó vào ô này trên máy mới.'),()=>{$('#bkt')?.select();msg('Mã đã hiện trong ô bên trên — chọn và copy thủ công.')})}
   else if(a==='paste')doImport($('#bkt').value)}
 function doImport(txt){let r;try{r=readBackup(txt)}catch{$('#bkm').textContent='File hoặc mã sao lưu không hợp lệ, hoặc là của môn khác.';return}
-  const nb=Object.keys(r.best).length,nw=r.wrong.length,nf=Object.keys(r.fix).length;
-  confirmBox(`Nhập ${nb} điểm đề, ${nw} câu sai và ${nf} đáp án đã sửa? Dữ liệu sẽ được gộp với dữ liệu hiện có.`,'Nhập',()=>{applyBackup(r);home();$('#sl').scrollIntoView();$('#bkm').textContent=`Đã nhập: ${nb} điểm đề, ${nw} câu sai, ${nf} đáp án đã sửa.`})}
+  const nb=Object.keys(r.best).length,nw=r.wrong.length,nf=Object.keys(r.fix).length,nh=r.hieu.length?`, ${r.hieu.length} thẻ đã hiểu`:'';
+  confirmBox(`Nhập ${nb} điểm đề, ${nw} câu sai${nh} và ${nf} đáp án đã sửa? Dữ liệu sẽ được gộp với dữ liệu hiện có.`,'Nhập',()=>{applyBackup(r);home();$('#sl').scrollIntoView();$('#bkm').textContent=`Đã nhập: ${nb} điểm đề, ${nw} câu sai${nh}, ${nf} đáp án đã sửa.`})}
+function fig(q){return!q.img?'':`<img class="fig" src="${q.img}" alt="Hình minh hoạ của câu hỏi" loading="lazy">${q.img2?`<details class="brite"><summary>Không thấy mũi tên? Xem ảnh tăng sáng</summary><img class="fig" src="${q.img2}" alt="Cùng hình trên, đã tăng tương phản để hiện mũi tên" loading="lazy"></details>`:''}`}
 function qHTML(id,i,done){const q=Q[id],ch=S.ans[i];
-  return`<div class="q" id="q${i}"><h3><span class="n">${i+1}.</span><span>${esc(q.q)}</span></h3><div class="tag">${esc(L[q.bai-1].split(':')[0])}</div>${q.img?`<img class="fig" src="${q.img}" alt="Hình minh hoạ của câu hỏi" loading="lazy">`:''}
+  return`<div class="q" id="q${i}"><h3><span class="n">${i+1}.</span><span>${esc(q.q)}</span></h3><div class="tag">${esc(L[q.bai-1].split(':')[0])}</div>${fig(q)}
   ${keys(q).map(k=>{let c='';if(done){if(k===q.a)c='right';else if(k===ch)c='wrong'}
    return`<label class="opt ${c}"><input type="radio" name="r${i}" value="${k}" ${ch===k?'checked':''} ${done?'disabled':''}><span class="bub">${k}</span><span>${esc(q.opts[k])}</span></label>`}).join('')}
-  ${done?`<div class="exp">${ch?'':'<span style="color:var(--red)">Bỏ trống. </span>'}Đáp án đúng: <b>${q.a}</b>${why(q)}${note(q)}${fixRow(q,ch)}</div>`:''}</div>`}
+  ${done?`<div class="exp">${ch?'':'<span style="color:var(--red)">Bỏ trống. </span>'}Đáp án đúng: <b>${q.a}</b>${why(q)}${note(q)}${more(q)}${fixRow(q,ch)}</div>${deep(q)}`:''}</div>`}
 function why(q){return !q.e?'':q.d?`<br><span class="alt">Claude nghĩ là <b>${q.d}</b>: ${esc(q.e)}</span>`:q.a===q.a0?' — '+esc(q.e):''}
-function note(q){return P[q.id]?`<br><span class="low">Sẽ đổi đáp án ${q.a} → ${P[q.id]} khi bấm Lưu</span>`:q.a!==q.a0?`<br><span class="low edited">Bạn đã sửa đáp án (gốc: ${q.a0})</span>`:q.pen?`<br><span class="low">Trên đề khoanh ${q.pen}, có vẻ khoanh nhầm — nên đối chiếu giáo trình</span>`:q.d?'<br><span class="low">Đáp án khoanh trên đề khác với ý Claude — nên đối chiếu giáo trình</span>':q.c==='low'?`<br><span class="low">Đáp án tham khảo, độ tin cậy thấp — nên đối chiếu giáo trình${q.x?'. '+esc(q.x):''}</span>`:''}
+function note(q){return P[q.id]?`<br><span class="low">Sẽ đổi đáp án ${q.a} → ${P[q.id]} khi bấm Lưu</span>`:q.a!==q.a0?`<br><span class="low edited">Bạn đã sửa đáp án (gốc: ${q.a0})</span>`:q.pen?`<br><span class="low">Trên đề khoanh ${q.pen}, nhưng tra lại thì ${q.a} hợp lý hơn</span>`:q.d?'<br><span class="low">Đáp án khoanh trên đề khác với ý Claude — nên đối chiếu giáo trình</span>':q.c==='low'?`<br><span class="low">Đáp án tham khảo, độ tin cậy thấp — nên đối chiếu giáo trình${q.x?'. '+esc(q.x):''}</span>`:''}
+const links=a=>a.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener noreferrer">${esc(x.t)}</a>`).join(' · ');
+function more(q){return(q.k?`<div class="hint"><b>Chỗ khó hiểu của đề:</b> ${esc(q.k)}</div>`:'')+(q.s?`<div class="src">Nguồn đối chiếu: ${links(q.s)}</div>`:'')}
+// Study cards: shown inline under reviewed questions and in full on the lesson page
+const KIND={'co-che':'Cơ chế','lam-sang':'Lâm sàng','so-sanh':'So sánh','con-so':'Con số','cau-truc':'Cấu trúc'};
+function cardBody(c){return`<p>${esc(c.body)}</p>${c.steps?`<ol class="steps">${c.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
+  ${c.table?`<div class="tbl"><table><thead><tr>${c.table.head.map(x=>`<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${c.table.rows.map(w=>`<tr>${w.map((x,i)=>i?`<td>${esc(x)}</td>`:`<th scope="row">${esc(x)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>`:''}
+  ${c.case?`<div class="case"><b>Tình huống</b>${esc(c.case)}</div>`:''}${c.tip?`<p class="tip"><b>Dễ nhầm / dễ nhớ:</b> ${esc(c.tip)}</p>`:''}
+  ${c.ask?`<details class="ask"><summary>Thử nghĩ: ${esc(c.ask.q)}</summary><p>${esc(c.ask.a)}</p></details>`:''}${c.src.length?`<div class="src">Nguồn: ${links(c.src)}</div>`:''}`}
+const inline=c=>`<details class="deep"><summary>Hiểu sâu hơn: ${esc(c.t)}</summary><div>${cardBody(c)}</div></details>`;
+function deep(q){return(byQ[q.id]||[]).slice(0,2).map(inline).join('')}
+function learn(b){
+  clearInterval(tick);S=null;const l=LN.find(x=>x.bai===b),i=LN.indexOf(l),known=new Set(store.get('hieu',[]));
+  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">Hiểu bài · <span id="kn"></span></span><button class="btn ghost" data-act="home">Về trang chính</button><button class="btn" data-les="${b}">Luyện bài này</button></div></div>
+  <div class="wrap study"><h1 style="font-size:clamp(28px,4vw,40px)">${esc(L[b-1])}</h1><p class="big">${esc(l.big)}</p><p class="lead"><b>Gặp ở đâu:</b> ${esc(l.why)}</p>
+  <nav class="toc" aria-label="Các thẻ trong bài">${l.cards.map((c,j)=>`<button data-card="${j}">${j+1}. ${esc(c.t)}</button>`).join('')}</nav>
+  ${l.cards.map((c,j)=>`<article class="card" id="c${j}"><div class="kind">${KIND[c.kind]||'Kiến thức'}</div><h2>${esc(c.t)}</h2>${cardBody(c)}
+   <div class="filters"><button data-know="${c.id}" aria-pressed="${known.has(c.id)}">Đã hiểu</button><button data-try="${j}">Làm ${c.qs.length} câu liên quan</button></div></article>`).join('')}
+  <div class="filters">${i>0?`<button data-learn="${LN[i-1].bai}">← ${esc(L[LN[i-1].bai-1].split(':')[0])}</button>`:''}${LN[i+1]?`<button data-learn="${LN[i+1].bai}">${esc(L[LN[i+1].bai-1].split(':')[0])} →</button>`:''}</div></div>`;
+  const count=()=>$('#kn').textContent=`đã hiểu ${l.cards.filter(c=>known.has(c.id)).length}/${l.cards.length} thẻ`;count();
+  $('#app').onchange=null;
+  $('#app').onclick=e=>{const t=e.target.closest('button');if(!t)return;const d=t.dataset;
+    if(d.know){known.has(d.know)?known.delete(d.know):known.add(d.know);store.set('hieu',[...known]);t.setAttribute('aria-pressed',known.has(d.know));count()}
+    else if(d.card)$('#c'+d.card).scrollIntoView({behavior:'smooth'});
+    else if(d.try){const c=l.cards[d.try];start(shuffle(c.qs).slice(0,PER),c.t,null,Math.min(PER,c.qs.length)*60,()=>learn(b))}
+    else if(d.les)start(shuffle(Q.filter(q=>q.bai===b).map(q=>q.id)).slice(0,PER),L[b-1].split(':')[0]+' – luyện tập',null,SECS,()=>learn(b));
+    else if(d.learn)learn(+d.learn);else if(d.act==='home')home()};
+  scrollTo(0,0)}
 function fixRow(q,ch){return`${ch&&ch!==q.a&&cur(q)!==ch?`<button class="mine" data-fix="${q.id}:${ch}">Đáp án của tôi (${ch}) mới đúng — sửa lại</button>`:''}<div class="fix"><span>Sửa đáp án đúng:</span>${keys(q).map(k=>`<button data-fix="${q.id}:${k}" aria-pressed="${cur(q)===k}" class="${P[q.id]===k?'pending':''}">${k}</button>`).join('')}</div>`}
 function sheet(done){return S.ids.map((id,i)=>{let c='';if(done)c=!S.ans[i]?'skip':S.ans[i]===Q[id].a?'ok':'no';else if(S.ans[i])c='done';return`<button class="${c}" data-jump="${i}" aria-label="Câu ${i+1}">${i+1}</button>`}).join('')}
 function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
-function start(ids,title,setIdx){
-  S={ids,title,setIdx,ans:Array(ids.length).fill(null),end:Date.now()+SECS*1000,t0:Date.now()};
-  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(title)} · ${ids.length} câu</span><span class="timer" id="tm">${fmt(SECS)}</span>
+function start(ids,title,setIdx,secs=SECS,back=null){
+  S={ids,title,setIdx,secs,back,ans:Array(ids.length).fill(null),end:Date.now()+secs*1000,t0:Date.now()};
+  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(title)} · ${ids.length} câu</span><span class="timer" id="tm">${fmt(secs)}</span>
   <button class="btn ghost" data-act="quit">Thoát</button><button class="btn" data-act="submit">Nộp bài</button></div></div>
   <div class="wrap exam"><div>${ids.map((id,i)=>qHTML(id,i,false)).join('')}<button class="btn primary" data-act="submit" style="width:100%;text-align:center">Nộp bài</button></div>
   <aside class="sheet ${ids.length>40?'many':''}"><p id="cnt">Đã làm 0/${ids.length}</p><div class="grid" id="grid">${sheet(false)}</div></aside></div>`;
@@ -90,7 +125,7 @@ function start(ids,title,setIdx){
   $('#app').onclick=e=>{const t=e.target.closest('button');if(!t)return;
     if(t.dataset.jump!=null)$('#q'+t.dataset.jump).scrollIntoView({behavior:'smooth'});
     else if(t.dataset.act==='submit'){const left=S.ans.filter(a=>!a).length;confirmBox(left?`Bạn còn ${left} câu chưa làm. Vẫn nộp bài?`:'Nộp bài và xem kết quả?','Nộp bài',finish)}
-    else if(t.dataset.act==='quit')confirmBox('Thoát sẽ huỷ bài đang làm. Thoát?','Thoát',home)};
+    else if(t.dataset.act==='quit')confirmBox('Thoát sẽ huỷ bài đang làm. Thoát?','Thoát',S.back||home)};
   clearInterval(tick);tick=setInterval(()=>{const s=Math.max(0,Math.round((S.end-Date.now())/1000)),el=$('#tm');if(!el)return;el.textContent=fmt(s);el.classList.toggle('low',s<=60);if(s<=0)finish(true)},500);
   scrollTo(0,0)}
 function confirmBox(msg,ok,fn){const m=document.createElement('div');m.className='modal';
@@ -100,20 +135,23 @@ function confirmBox(msg,ok,fn){const m=document.createElement('div');m.className
 function finish(timeout){
   clearInterval(tick);document.querySelectorAll('.modal').forEach(m=>m.remove());
   const n=S.ids.length,right=S.ids.filter((id,i)=>S.ans[i]===Q[id].a).length,score=Math.round(right/n*100)/10;
-  S.used=Math.min(SECS,Math.round((Date.now()-S.t0)/1000));S.timeout=timeout===true;S.filter='all';
+  S.used=Math.min(S.secs,Math.round((Date.now()-S.t0)/1000));S.timeout=timeout===true;S.filter='all';
   if(S.setIdx!=null){const b=store.get('best',{});b[S.setIdx]=Math.max(b[S.setIdx]??0,score);store.set('best',b)}
   const w=new Set(store.get('wrong',[]));S.ids.forEach((id,i)=>S.ans[i]===Q[id].a?w.delete(id):w.add(id));store.set('wrong',[...w]);
   result();scrollTo(0,0)}
 function result(){
   const n=S.ids.length,right=S.ids.filter((id,i)=>S.ans[i]===Q[id].a).length,score=Math.round(right/n*100)/10;
   const by={};S.ids.forEach((id,i)=>{const b=Q[id].bai;by[b]??=[0,0];by[b][1]++;if(S.ans[i]===Q[id].a)by[b][0]++});
+  const miss={};S.ids.forEach((id,i)=>{if(S.ans[i]!==Q[id].a)(byQ[id]||[]).slice(0,1).forEach(c=>miss[c.id]=(miss[c.id]||0)+1)});
+  const again=CARDS.filter(c=>miss[c.id]).sort((a,b)=>miss[b.id]-miss[a.id]).slice(0,5);
   const skipped=S.ans.filter(a=>!a).length,need=id=>Q[id].c==='low'||Q[id].a!==Q[id].a0,nChk=S.ids.filter(need).length,nEd=S.ids.filter(id=>Q[id].a!==Q[id].a0).length;
-  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(S.title)} · Kết quả</span><button class="btn ghost" data-act="home">Về trang chính</button><button class="btn" data-act="again">Làm lại đề này</button></div></div>
+  $('#app').innerHTML=`<div class="bar"><div class="in"><span class="t">${esc(S.title)} · Kết quả</span><button class="btn ghost" data-act="home">${S.back?'Về thẻ kiến thức':'Về trang chính'}</button><button class="btn" data-act="again">Làm lại đề này</button></div></div>
   <div class="wrap"><div class="result"><div class="stamp ${score>=5?'pass':''}"><div><b>${score.toFixed(1)}</b><span>điểm / 10</span></div></div>
   <div><h1 style="font-size:clamp(28px,4vw,40px)">${score>=8?'Rất tốt!':score>=5?'Đạt yêu cầu':'Cần ôn thêm'}</h1>
   <p class="lead">Đúng ${right}/${n} câu · sai ${n-right-skipped} · bỏ trống ${skipped} · thời gian ${fmt(S.used)}${S.timeout?' (hết giờ, tự nộp)':''}</p>
   <div class="rows">${Object.keys(by).sort((a,b)=>a-b).map(b=>`<div class="row"><span>${esc(L[b-1])}</span><span class="meter"><i style="width:${by[b][0]/by[b][1]*100}%"></i></span><span>${by[b][0]}/${by[b][1]}</span></div>`).join('')}</div></div></div>
   <div class="callout"><div><b>Thấy đáp án chưa đúng?</b> Dưới mỗi câu có nút sửa: bấm "Đáp án của tôi mới đúng" hoặc chọn lại đáp án, rồi bấm <b>Lưu</b>. Chỉ khi lưu thì điểm bài này mới được chấm lại và mọi đề sau dùng đáp án đã sửa; không lưu thì giữ nguyên.${nEd?` <b>${nEd} câu trong bài đã được sửa.</b>`:''}</div><button class="btn" data-f="check">Soát đáp án bài này</button></div>
+  ${again.length?`<section class="relearn"><h2>Nên hiểu lại</h2><p class="lead">Những ý đứng sau các câu bạn làm sai hoặc bỏ trống.</p>${again.map(inline).join('')}</section>`:''}
   <div class="exam"><div><div class="filters"><button data-f="all" aria-pressed="${S.filter==='all'}">Tất cả</button><button data-f="bad" aria-pressed="${S.filter==='bad'}">Sai và bỏ trống (${n-right})</button><button data-f="check" aria-pressed="${S.filter==='check'}">Cần soát đáp án (${nChk})</button></div><div id="rv"></div></div>
   <aside class="sheet ${n>40?'many':''}"><p>Xanh: đúng · Đỏ: sai · Viền: bỏ trống</p><div class="grid">${sheet(true)}</div></aside></div></div>${savebar()}`;
   $('#rv').innerHTML=S.ids.map((id,i)=>(S.filter==='bad'&&S.ans[i]===Q[id].a)||(S.filter==='check'&&!need(id))?'':qHTML(id,i,true)).join('')||`<p class="lead">${S.filter==='check'?'Bài này không có câu nào cần soát.':'Không có câu sai. Tuyệt vời!'}</p>`;
@@ -123,7 +161,7 @@ function result(){
     else if(t.dataset.fix){const[id,k]=t.dataset.fix.split(':');pend(+id,k);const y=scrollY;result();scrollTo(0,y)}
     else if(t.dataset.act==='save'||t.dataset.act==='cancel'){t.dataset.act==='save'?saveP():P={};const y=scrollY;result();scrollTo(0,y)}
     else if(t.dataset.jump!=null){if(!$('#q'+t.dataset.jump)){S.filter='all';result()}$('#q'+t.dataset.jump).scrollIntoView({behavior:'smooth'})}
-    else if(t.dataset.act==='home'||t.dataset.act==='again'){const go=t.dataset.act==='home'?home:()=>{P={};start(S.ids,S.title,S.setIdx)};Object.keys(P).length?confirmBox('Các đáp án bạn chọn sửa chưa được lưu và sẽ bị bỏ. Tiếp tục?','Bỏ thay đổi',go):go()}}}
+    else if(t.dataset.act==='home'||t.dataset.act==='again'){const go=t.dataset.act==='home'?S.back||home:()=>{P={};start(S.ids,S.title,S.setIdx,S.secs,S.back)};Object.keys(P).length?confirmBox('Các đáp án bạn chọn sửa chưa được lưu và sẽ bị bỏ. Tiếp tục?','Bỏ thay đổi',go):go()}}}
 // Answer editor: browse every question, change its correct answer, export/import corrections
 let E={f:'low',b:0,s:'',lim:40};
 function editor(){
@@ -153,9 +191,9 @@ function editor(){
 function list(){
   const fix=store.get('fix',{}),s=E.s.trim().toLowerCase();
   const r=Q.filter(q=>(E.f==='all'||(E.f==='low'?q.c==='low':fix[q.id]))&&(!E.b||q.bai===E.b)&&(!s||(q.q+' '+Object.values(q.opts).join(' ')).toLowerCase().includes(s)));
-  $('#el').innerHTML=r.slice(0,E.lim).map(q=>`<div class="q"><h3><span class="n">#${q.id+1}</span><span>${esc(q.q)}</span></h3><div class="tag">${esc(L[q.bai-1].split(':')[0])}</div>${q.img?`<img class="fig" src="${q.img}" alt="Hình minh hoạ của câu hỏi" loading="lazy">`:''}
+  $('#el').innerHTML=r.slice(0,E.lim).map(q=>`<div class="q"><h3><span class="n">#${q.id+1}</span><span>${esc(q.q)}</span></h3><div class="tag">${esc(L[q.bai-1].split(':')[0])}</div>${fig(q)}
   ${keys(q).map(k=>`<button class="opt ${k===cur(q)?'right':''} ${P[q.id]===k?'pending':''}" data-fix="${q.id}:${k}"><span class="bub">${k}</span><span>${esc(q.opts[k])}</span></button>`).join('')}
-  <div class="exp">Đang dùng đáp án <b>${q.a}</b>${why(q)}${note(q)}</div></div>`).join('')
+  <div class="exp">Đang dùng đáp án <b>${q.a}</b>${why(q)}${note(q)}${more(q)}</div>${deep(q)}</div>`).join('')
   +(r.length>E.lim?`<button class="btn" data-act="more" style="width:100%;text-align:center">Xem thêm (${r.length-E.lim} câu)</button>`:'')
   ||'<p class="lead">Không có câu nào khớp.</p>'}
 if(!Q.length)$('#app').innerHTML='<div class="wrap"><p>Không tải được dữ liệu câu hỏi. Hãy để các file .js cùng thư mục với trang này.</p></div>';else home();

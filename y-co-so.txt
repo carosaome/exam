@@ -16,6 +16,7 @@ Câu 2. Mô tả nào sau đây về xương hàm dưới đúng:
   *B. Gồm có 3 phần: thân xương, góc xương và ngành xương
    C. Nó tiếp khớp với xương hàm trên
    D. Thân xương có xoang
+   Lưu ý: Sách chuẩn chia xương hàm dưới thành 1 thân và 2 ngành, góc hàm chỉ là chỗ nối; B là câu gần đúng nhất.
 
 Câu 3. Mô tả nào sau đây đúng về xương thái dương:
   *A. Gồm 3 phần: phần trai, phần đá và phần nhĩ
@@ -40,6 +41,7 @@ Câu 6. Xương trán tiếp khớp với các xương: [?]
   *B. Xương đỉnh, xương gò má, xương mũi, xương hàm trên
    C. Xương thái dương, xương hàm trên
    D. Xương sàng, xương bướm
+   Lưu ý: D (xương sàng, xương bướm) cũng đúng về giải phẫu nhưng B kể được nhiều xương hơn.
 
 Câu 7. Thóp trước được tạo nên từ các xương:
   *A. Xương đỉnh và xương trán
@@ -214,6 +216,7 @@ Câu 35. Cơ nào sau đây làm môi đóng lại: [?]
    B. Cơ chân bướm trong
   *C. Cơ mút
    D. Cơ cắn
+   Lưu ý: Cơ khép môi thật sự là cơ vòng miệng nhưng đề không có; cơ mút chỉ là đáp án gần nhất.
 
 Câu 36. Một bệnh nhân chấn thương sọ não máu chảy ra từ ống tai ngoài xương có khả năng tổn thương nhất là
    A. Xương trán
@@ -226,6 +229,7 @@ Câu 37. Một BN chấn thương sọ não với dấu hiệu đeo kính râm, 
    B. Xương sàng
    C. Xương bướm
    D. Xương thái dương
+   Lưu ý: Xương sàng cũng thuộc nền sọ trước và hay vỡ kèm, nên có thầy cô chọn B; nên hỏi lại đáp án của trường.
 
 Câu 38. Xương sọ tạng được chỉ ở đầu mũi tên là xương:
    (Hình: img/b01-38.jpg)
@@ -254,6 +258,7 @@ Câu 41. Cấu trúc được chỉ ra trên hình ảnh xương bướm sau là
    B. Cánh lớn
    C. Cánh nhỏ
   *D. Hố yên
+   Lưu ý: Hình in tối, phải tăng sáng mới thấy mũi tên hướng vào giữa.
 
 Câu 42. Cơ thuộc nhóm cơ nhai được chỉ ra ở đầu mũi tên sau là: [?]
    (Hình: img/b01-42.jpg)
@@ -261,6 +266,7 @@ Câu 42. Cơ thuộc nhóm cơ nhai được chỉ ra ở đầu mũi tên sau l
    B. Cơ chân bướm trong
   *C. Cơ chân bướm ngoài
    D. Cơ thái dương
+   Lưu ý: Hình in rất tối, mũi tên gần như không nhìn thấy; hình có cả cơ chân bướm trong và ngoài nên dễ nhầm.
 
 Câu 43. Cơ thuộc nhóm cơ vùng cổ bên được chỉ ra ở đầu mũi tên sau là: [?]
    (Hình: img/b01-43.jpg)
@@ -268,6 +274,7 @@ Câu 43. Cơ thuộc nhóm cơ vùng cổ bên được chỉ ra ở đầu mũi
   *B. Cơ ức đòn chũm
    C. Cơ ức móng
    D. Cơ ức giáp
+   Lưu ý: Không nhìn thấy mũi tên trong hình; đáp án suy từ cụm từ 'vùng cổ bên' và cơ nổi bật trên hình.
 
 Câu 44. Cơ thuộc nhóm cơ nhai được chỉ ra ở đầu mũi tên sau là:
    (Hình: img/b01-44.jpg)
@@ -303,6 +310,7 @@ Câu 48. Tĩnh mạch vùng cổ được chỉ ra ở đầu mũi tên sau là:
   *B. Tĩnh mạch cảnh trong
    C. Tĩnh mạch dưới đòn
    D. Tĩnh mạch cảnh chung
+   Lưu ý: Hình in tối, mũi tên chỉ thấy rõ khi tăng sáng.
 
 ============================================================
 BÀI 2: GIẢI PHẪU VÀ CHỨC NĂNG VÙNG THÂN MÌNH
@@ -313,6 +321,7 @@ Câu 1. Mô tả nào sau đây đúng về xương đốt sống:
    B. Thân đốt sống ở phía sau
    C. Gồm có 1 mỏm gai, 1 mỏm ngang và 4 mỏm khớp
   *D. Khớp giữa các thân đốt sống là khớp sụn
+   Lưu ý: Phương án A in là 'dễ định hình', có thể là in nhầm của 'xương bất định hình'; nếu vậy A cũng đúng.
 
 Câu 2. Mô tả nào sau đây về xương sườn là đúng:
   *A. Các động mạch, tĩnh mạch và thần kinh gian sườn đi trong rãnh sườn
@@ -331,6 +340,7 @@ Câu 4. Xương sườn nào là xương sườn giả:
    B. Xương sườn VII
   *C. Xương sườn VIII
    D. Xương sườn XII
+   Lưu ý: Có sách gộp cả sườn cụt vào sườn giả (VIII–XII), khi đó D cũng đúng; đề đã tách riêng sườn cụt nên chọn C.
 
 Câu 5. Mô tả nào sau đây về xương ức đúng:
    A. Có 2 phần: Cán ức, thân ức
@@ -379,18 +389,21 @@ Câu 12. Đặc điểm nào sau đây có tính quyết định nhất để ph
   *B. Mỏm ngang và thân có hõm khớp với xương sườn
    C. Thân đốt sống dẹt và nhỏ
    D. Lỗ đốt sống rộng hơn đoạn khác
+   Lưu ý: Phương án A in 'dài và trúc', có lẽ là 'dài và chúc (xuống)'.
 
 Câu 13. Đặc điểm đúng về các xương sườn:
    A. Chỏm tiếp khớp với mỏm ngang đốt sống
    B. Cổ là phần thắt hẹp giữa củ và thân sườn
    C. Củ sườn tiếp khớp với thân đốt sống
   *D. Đầu sau thân xương sườn có củ sườn
+   Lưu ý: Nói chặt chẽ thì củ sườn nằm ở chỗ nối cổ với thân; ba câu còn lại sai rõ.
 
 Câu 14. Mô tả đúng về cán ức: [?]
   *A. Cán ức nối với thân ức tại góc ức
    B. Khuyết đòn ở bờ trên cán ức
    C. Khuyết tĩnh mạch cảnh ở bờ bên cán ức
    D. Khuyết để khớp với sụn sườn 2 chỉ nằm ở cán ức
+   Lưu ý: B cũng có thể xem là đúng vì hai khuyết đòn nằm ở hai góc trên, hai bên khuyết tĩnh mạch cảnh; A chắc chắn hơn.
 
 Câu 15. Mô tả đúng về số lượng các cơ hô hấp ở một nửa cơ thể:
   *A. 11 cơ gian sườn ngoài
@@ -415,6 +428,7 @@ Câu 18. Hai đường thẳng đứng dùng để chia thành bụng trước b
    B. Hai điểm thấp nhất bờ sườn
   *C. Hai điểm giữa bờ sườn phải và trái xuống
    D. Hai mỏm gai đốt sống thắt lưng
+   Lưu ý: Sách quốc tế dùng đường giữa xương đòn tới giữa nếp bẹn; trong các phương án thì C gần nhất.
 
 Câu 19. Cấu tạo của một xương sườn điển hình có rãnh sườn nằm ở vị trí nào?
    A. Bờ trên, mặt trong xương sườn
@@ -458,8 +472,9 @@ Câu 25. Cấu trúc được chỉ ra trên đốt sống sau là: [?]
    B. Mỏm ngang
   *C. Mỏm khớp trên
    D. Mỏm khớp dưới
+   Lưu ý: Hình in quá tối, không nhìn rõ mũi tên chỉ vào đâu; đáp án chỉ là phỏng đoán.
 
-Câu 26. Cấu trúc được chỉ ra trên cột sống sau là: [?]
+Câu 26. Cấu trúc được chỉ ra trên cột sống sau là:
    (Hình: img/b02-26.jpg)
   *A. Đĩa gian đốt sống
    B. Thân đốt sống
@@ -472,6 +487,7 @@ Câu 27. Cơ được chỉ ra trên thành ngực sau đây là: [?]
   *B. Cơ gian sườn ngoài
    C. Cơ gian sườn trong cùng
    D. Cơ ngang ngực
+   Lưu ý: Mũi tên chìm trong nền đen, gần như không thấy trên giấy; cần hỏi lại thầy cô hoặc xem hình gốc.
 
 Câu 28. Cấu trúc chui qua cơ hoành sau là:
    (Hình: img/b02-28.jpg)
@@ -500,6 +516,7 @@ Câu 31. Cơ được chỉ ra trên thành bụng sau đây là: [?]
   *B. Cơ thẳng bụng
    C. Cơ chéo bụng ngoài
    D. Cơ chéo bụng trong
+   Lưu ý: Hình in tối, mũi tên khó thấy bằng mắt thường.
 
 Câu 32. Cơ được chỉ ra trên thành bụng sau đây là:
    (Hình: img/b02-32.jpg)
@@ -583,6 +600,7 @@ Câu 12. Xương chậu được hợp thành từ mấy phần chính?
    B. 2 phần
   *C. 3 phần
    D. 4 phần
+   Lưu ý: Giấy in sai nhãn thành A, A, B, C; '3 phần' trên giấy mang chữ B, còn ở đây đã đánh lại là C.
 
 Câu 13. Chức năng chính của xương bánh chè là:
    A. Hỗ trợ nâng đỡ cơ thể
@@ -679,6 +697,7 @@ Câu 28. Lớp nông của cơ vùng mông gồm có:
    B. Cơ mông lớn, cơ bịt ngoài.
    C. Cơ mông lớn, cơ mông nhỡ.
    D. Cơ căng mạc đùi, cơ bịt ngoài.
+   Lưu ý: Cách chia lớp khác nhau giữa các sách; sách tiếng Anh thường gộp cả ba cơ mông vào nhóm nông.
 
 Câu 29. Cơ thuộc thành trong của nách là:
    A. Cơ dưới vai
@@ -697,18 +716,21 @@ Câu 31. Cơ nào sau đây thuộc lớp giữa vùng mông: [?]
    B. Cơ mông bé
    C. Cơ hình lê
    D. Cơ căng cân đùi
+   Lưu ý: Một số sách xếp cả cơ hình lê vào lớp giữa; tôi không tìm được giáo trình để xác nhận.
 
 Câu 32. Trong các khớp sau khớp nào là khớp bất động: [?]
    A. Khớp giữa xương sườn và xương ức
    B. Khớp thái dương hàm
    C. Khớp giữa các thân đốt sống
   *D. Khớp giữa đầu xa xương chày và xương mác
+   Lưu ý: Khớp sườn I với xương ức cũng là khớp sụn gần như không cử động, nhưng các khớp ức sườn khác thì có cử động.
 
 Câu 33. Khớp cổ chân là chỗ tiếp khớp giữa: [?]
    A. Hai xương cẳng chân với mặt trên xương sên.
    B. Đầu dưới 2 xương cẳng chân với mặt trên xương sên.
   *C. Mộng chày mác với mặt trên xương sên.
    D. Đầu dưới 2 xương cẳng chân với mặt bên xương sên
+   Lưu ý: B mô tả gần như cùng một ý; C chọn vì nêu đúng tên cấu trúc mộng chày mác.
 
 Câu 34. Có thể bắt động mạch đùi ở vị trí:
   *A. Giữa nếp lằn bẹn
@@ -751,6 +773,7 @@ Câu 40. Thần kinh mông trên vận động cơ nào dưới đây: [?]
    B. Cơ hình quả lê
    C. Cơ mông bé
    D. Cơ bịt trong
+   Lưu ý: Câu có hai đáp án đúng là A (mông nhỡ) và C (mông bé); chọn A chỉ là quy ước, nên hỏi lại thầy cô.
 
 Câu 41. Thần kinh mông dưới vận động cho cơ nào sau đây:
   *A. Cơ mông lớn
@@ -799,6 +822,7 @@ Câu 48. Dây thần kinh tương ứng mũi tên chỉ trên hình ảnh là: [
   *B. Thần kinh giữa
    C. Thần kinh quay
    D. Thần kinh cơ bì
+   Lưu ý: Hình in quá tối, không nhìn thấy mũi tên; không thể biết chắc dây thần kinh nào được hỏi.
 
 Câu 49. Động mạch tương ứng mũi tên chỉ trên hình ảnh là:
    (Hình: img/b03-49.jpg)
@@ -841,6 +865,7 @@ Câu 54. Xương tương ứng mũi tên chỉ trên hình ảnh xương cổ ta
   *B. Xương thuyền
    C. Xương tháp
    D. Xương đậu
+   Lưu ý: Mũi tên đen trên nền tối, đầu nằm sát ranh giới xương thuyền và xương thang; trong các phương án chỉ có xương thuyền phù hợp.
 
 Câu 55. Cấu trúc tương ứng mũi tên chỉ trên hình ảnh xương chậu là:
    (Hình: img/b03-55.jpg)
@@ -869,6 +894,7 @@ Câu 58. Cơ tương ứng mũi tên chỉ trên hình ảnh cơ vùng cánh tay
    B. Cơ quạ
    C. Cơ cánh tay
    D. Cơ tam đầu
+   Lưu ý: Hình in quá tối, không nhìn thấy mũi tên; đáp án suy từ cơ được vẽ nổi bật nhất.
 
 Câu 59. Cơ tương ứng mũi tên chỉ trên hình ảnh cơ vùng cánh tay trước là: [?]
    (Hình: img/b03-59.jpg)
@@ -876,6 +902,7 @@ Câu 59. Cơ tương ứng mũi tên chỉ trên hình ảnh cơ vùng cánh tay
   *B. Cơ quạ
    C. Cơ cánh tay
    D. Cơ tam đầu
+   Lưu ý: Chỉ thấy rõ thân mũi tên, phần đầu chìm vào nền tối.
 
 Câu 60. Cơ tương ứng mũi tên chỉ trên hình ảnh cơ vùng mông là:
    (Hình: img/b03-60.jpg)
@@ -897,6 +924,7 @@ Câu 62. Cơ tương ứng mũi tên chỉ trên hình ảnh cơ vùng đùi tro
    B. Cơ khép dài
    C. Cơ khép ngắn
    D. Cơ thon
+   Lưu ý: Hình in quá tối, không nhìn thấy mũi tên; đáp án suy từ cơ được vẽ nổi bật nhất.
 
 ============================================================
 BÀI 4: GIẢI PHẪU VÀ CHỨC NĂNG HỆ TUẦN HOÀN
@@ -1022,6 +1050,7 @@ Câu 20. Vách ngăn giữa các buồng tim nằm ở đầu mũi tên trên h�
    B. Vách gian nhĩ
    C. Vách nhĩ thất trái
    D. Vách nhĩ thất phải
+   Lưu ý: Mũi tên đen trên nền tối, đầu mũi tên lẫn vào buồng thất trái nên khó thấy.
 
 Câu 21. Van tim nằm ở đầu mũi tên trên hình ảnh sau là:
    (Hình: img/b04-21.jpg)
@@ -1036,6 +1065,7 @@ Câu 22. Động mạch nuôi cơ tim nằm ở đầu mũi tên trên hình ả
    B. Động mạch vành phải
    C. Động mạch gian thất trước
    D. Động mạch mũ
+   Lưu ý: Đầu mũi tên gần chỗ chia nhánh nên dễ nhầm với động mạch gian thất trước hoặc động mạch mũ.
 
 Câu 23. Động mạch nằm ở đầu mũi tên trên hình ảnh sau là [?]
    (Hình: img/b04-23.jpg)
@@ -1043,6 +1073,7 @@ Câu 23. Động mạch nằm ở đầu mũi tên trên hình ảnh sau là [?]
   *B. Động mạch thận trái
    C. Động mạch thượng thận phải
    D. Động mạch thượng thận trái
+   Lưu ý: Mũi tên đen nhỏ trên nền tối, khó thấy.
 
 Câu 24. Mạch máu nằm ở đầu mũi tên trên hình ảnh sau là: [?]
    (Hình: img/b04-24.jpg)
@@ -1050,6 +1081,7 @@ Câu 24. Mạch máu nằm ở đầu mũi tên trên hình ảnh sau là: [?]
    B. Tĩnh mạch tim nhỏ
   *C. Xoang tĩnh mạch vành
    D. Tĩnh mạch tim giữa
+   Lưu ý: Mũi tên đen trên nền tối, khó thấy.
 
 Câu 25. Tĩnh mạch nằm ở đầu mũi tên trên hình ảnh sau là: [?]
    (Hình: img/b04-25.jpg)
@@ -1057,6 +1089,7 @@ Câu 25. Tĩnh mạch nằm ở đầu mũi tên trên hình ảnh sau là: [?]
    B. Tĩnh mạch chủ dưới
    C. Tĩnh mạch thận
    D. Tĩnh mạch mạc treo tràng trên
+   Lưu ý: Hình in quá tối, không nhìn rõ mũi tên chỉ vào đâu; đáp án chỉ là phỏng đoán.
 
 Câu 26. Tĩnh mạch nằm ở đầu mũi tên trên hình ảnh sau là:
    (Hình: img/b04-26.jpg)
@@ -1071,6 +1104,7 @@ Câu 27. Cấu trúc thuộc màng ngoài tim nằm ở đầu mũi tên trên h
    B. Lá tạng
    C. Ngoại tâm mạc sợi
    D. Phúc mạc trung gian
+   Lưu ý: Đầu mũi tên trắng lẫn vào vùng trắng gần mép cắt; lá thành dính sát ngoại tâm mạc sợi nên dễ nhầm.
 
 Câu 28. Cấu trúc động mạch nằm ở đầu mũi tên trên hình ảnh sau là:
    (Hình: img/b04-28.jpg)
@@ -1112,10 +1146,11 @@ BÀI 5: GIẢI PHẪU HỆ HÔ HẤP
 ============================================================
 
 Câu 1. Kể từ trên xuống dưới, các phần ổ thanh quản là: [?]
-   A. Tiền đình – thanh môn - ổ dưới thanh môn
+  *A. Tiền đình – thanh môn - ổ dưới thanh môn
    B. Tiền đình – thanh môn - buồng thanh quản - ổ dưới thanh môn
-  *C. Tiền đình – buồng thanh quản – thanh môn - ổ dưới thanh môn
+   C. Tiền đình – buồng thanh quản – thanh môn - ổ dưới thanh môn
    D. Thanh môn – tiền đình - ổ dưới thanh môn
+   Lưu ý: Có sách gọi phần giữa là buồng thanh quản (thanh thất), nên phương án C cũng dễ gây phân vân.
 
 Câu 2. Hố hạnh nhân khẩu cái là hố nằm giữa hai nếp khẩu cái mềm. Nếp phía sau gọi là:
    A. Nếp khẩu cái
@@ -1188,6 +1223,7 @@ Câu 13. Niêm mạc mũi được chia thành các vùng sau:
   *B. Vùng khứu giác - trên xoăn mũi trên
    C. Vùng khứu giác - trên xoăn mũi giữa
    D. Vùng hô hấp - trên xoăn mũi trên
+   Lưu ý: Ranh giới hai vùng khác nhau tuỳ sách; có tài liệu tính cả phần trên xoăn mũi giữa vào vùng khứu.
 
 Câu 14. Khoang mũi đóng vai trò nào sau đây trong hệ hô hấp:
    A. Trao đổi khí trực tiếp với máu
@@ -1230,6 +1266,7 @@ Câu 20. Mô tả sau về phổi trái đúng:
    B. Có 3 phế quản thùy
    C. Gồm có 3 thùy phổi
    D. Có dung tích lớn hơn phổi phải
+   Lưu ý: Có tài liệu tính phổi trái chỉ 8 đến 9 phân thùy, nhưng ba phương án còn lại đều sai.
 
 Câu 21. Mô tả sau đây về màng phổi đúng:
   *A. Màng phổi gồm 2 lá
@@ -1243,6 +1280,7 @@ Câu 22. Cấu trúc nằm ở đầu mũi tên trên hình ảnh bổ dọc qua
   *B. Cuốn mũi giữa
    C. Cuốn mũi dưới
    D. Ngách mũi giữa
+   Lưu ý: Thân mũi tên đi ngang qua ngách mũi giữa nên dễ nhầm; đầu mũi tên chạm cuốn mũi giữa.
 
 Câu 23. Cấu trúc nằm ở đầu mũi tên trên hình ảnh bổ dọc qua hầu sau là:
    (Hình: img/b05-23.jpg)
@@ -1250,6 +1288,7 @@ Câu 23. Cấu trúc nằm ở đầu mũi tên trên hình ảnh bổ dọc qua
   *B. Xoang bướm
    C. Xoang sàng
    D. Xoang hàm trên
+   Lưu ý: Mũi tên đen trên nền tối, chỉ thấy một phần.
 
 Câu 24. Cấu trúc nằm ở đầu mũi tên trên hình ảnh bổ dọc qua hầu sau là:
    (Hình: img/b05-24.jpg)
@@ -1329,6 +1368,7 @@ Câu 2. Tạng nào sau đây nằm ngoài phúc mạc: [?]
    B. Gan
   *C. Thận
    D. Tụy
+   Lưu ý: Tụy cũng nằm sau phúc mạc nên D có phần đúng; chọn thận vì thận là tạng ngoài phúc mạc điển hình.
 
 Câu 3. Tạng nào sau đây nằm trong phúc mạc:
   *A. Dạ dày
@@ -1389,6 +1429,7 @@ Câu 12. Mô tả sau đây về dạ dày đúng: [?]
    B. Bờ cong nhỏ có mạc nối nhỏ bám
    C. Đáy vị là phần thấp nhất
    D. Chỉ liên quan với cơ hoành ở mặt trước
+   Lưu ý: A và B đều đúng (mạc nối nhỏ có bám bờ cong nhỏ); chọn A vì là mô tả cơ bản nhất, nên hỏi lại giảng viên.
 
 Câu 13. Mô tả nào sau đây về tá tràng đúng:
    A. Hành tá tràng là nửa bên phải của phần trên tá tràng
@@ -1413,6 +1454,7 @@ Câu 16. Rốn gan chứa các thành phần sau:
   *B. Động mạch gan riêng, tĩnh mạch cửa, ống mật chủ
    C. Dây chằng tròn, dây chằng liềm, động mạch gan, ống mật chủ, tĩnh mạch cửa
    D. Mạc nối nhỏ, ống mật, tĩnh mạch chủ dưới
+   Lưu ý: Chính xác thì đường mật ở rốn gan là ống gan, chưa phải ống mật chủ; B vẫn là phương án đúng nhất.
 
 Câu 17. Đáy vị là phần nào sau đây của dạ dày:
    A. Phần thấp nhất của dạ dày
@@ -1443,6 +1485,7 @@ Câu 21. Mặt sau dạ dày liên quan với thành phần sau: [?]
   *B. Lách
    C. Gan
    D. Thận phải
+   Lưu ý: Một số sách kể cả đại tràng ngang/mạc treo đại tràng ngang ở mặt sau, nên A cũng có phần đúng.
 
 Câu 22. Phần nào của tá tràng dính chặt vào đầu tụy:
    A. Phần trên
@@ -1455,6 +1498,7 @@ Câu 23. Mô tả sau về tá tràng là đúng:
    B. Dài khoảng 30 cm
    C. Có 2 đoạn di động không dính vào thành bụng sau
   *D. Được chia thành 4 đoạn
+   Lưu ý: Có nguồn ghi tá tràng dài 25–30 cm nên B dễ gây nhầm; giáo trình thường ghi khoảng 25 cm.
 
 Câu 24. Mô tả sau về hình thể ngoài của gan đúng
    A. Toàn bộ gan được phúc mạc che phủ
@@ -1467,6 +1511,7 @@ Câu 25. Mô tả nào sau đây về tụy đúng: [?]
   *B. Tá tràng ôm quanh đầu tụy
    C. Tụy nằm trước động mạch chủ bụng
    D. Ống tụy phụ đổ vào nhú tá bé
+   Lưu ý: B, C và D đều đúng về giải phẫu, chỉ A sai; chọn B vì tiêu biểu nhất, nên hỏi lại giảng viên.
 
 Câu 26. Lớp bọc bên ngoài đại tràng gọi là:
    A. Mạc nối lớn
@@ -1562,13 +1607,15 @@ Câu 40. Cấu trúc nằm ở đầu mũi tên trên hình ảnh tá tràng sau
    B. Nhú tá bé
    C. Ống tụy phụ
    D. Ống mật chủ
+   Lưu ý: Hình in tối, không thấy rõ nhú; phân biệt nhú lớn/bé chỉ dựa vào vị trí thấp của mũi tên.
 
 Câu 41. Cấu trúc nằm ở đầu mũi tên trên hình ảnh ruột già sau là: [?]
    (Hình: img/b06-41.jpg)
-   A. Ruột thừa
+  *A. Ruột thừa
    B. Hồi tràng
-  *C. Manh tràng
+   C. Manh tràng
    D. Hỗng tràng
+   Lưu ý: Mũi tên đen in chìm trong nền đen, trên giấy gần như không thấy.
 
 Câu 42. Cấu trúc nằm ở đầu mũi tên trên hình ảnh manh tràng sau là:
    (Hình: img/b06-42.jpg)
@@ -1597,6 +1644,7 @@ Câu 45. Cấu trúc nằm ở đầu mũi tên trên hình ảnh gan mật sau 
    B. Ống mật chủ
    C. Ống túi mật
   *D. Ống gan chung
+   Lưu ý: Mũi tên chỉ vào đường mật ở rốn gan, nhưng hình không phân biệt được ống gan chung, ống mật chủ hay ống túi mật.
 
 Câu 46. Cấu trúc nằm ở đầu mũi tên trên hình ảnh gan sau là:
    (Hình: img/b06-46.jpg)
@@ -1632,6 +1680,7 @@ Câu 50. Cấu trúc nằm ở đầu mũi tên trên hình tá tuỵ sau là
   *B. Ống tuỵ chính
    C. Ống mật chủ
    D. Ống gan trái
+   Lưu ý: Ống mật chủ đi sát đoạn cuối ống tụy chính nên đầu mũi tên nằm gần cả hai.
 
 Câu 51. Cấu trúc nằm ở đầu mũi tên trên hình ảnh chậu hông nữ sau là
    (Hình: img/b06-51.jpg)
@@ -1653,6 +1702,7 @@ Câu 53. Cấu trúc nằm ở đầu mũi tên trên hình ảnh gan sau là [?
   *B. Thuỳ vuông
    C. Thuỳ sau
    D. Thuỳ trước
+   Lưu ý: Mũi tên đen chìm trong nền tối, không đọc chắc được đầu mũi tên.
 
 Câu 54. Cấu trúc nằm ở đầu mũi tên trên hình ảnh manh tràng sau là [?]
    (Hình: img/b06-54.jpg)
@@ -1660,6 +1710,7 @@ Câu 54. Cấu trúc nằm ở đầu mũi tên trên hình ảnh manh tràng sa
   *B. Hồi tràng
    C. Ruột thừa
    D. Tá tràng
+   Lưu ý: Mũi tên đen chìm trong nền đen, chỉ còn dấu vết ở cạnh hồi tràng.
 
 Câu 55. Cấu trúc nằm ở đầu mũi tên trên hình chậu hông nữ sau là
    (Hình: img/b06-55.jpg)
@@ -1723,6 +1774,7 @@ Câu 63. Cấu trúc nằm ở đầu mũi tên trên hình ảnh cấu tạo c�
   *B. Ngà răng
    C. Cement răng
    D. Tuỷ răng
+   Lưu ý: Mũi tên đi ngang lớp cement mỏng ngay cổ răng nên dễ nhầm với C.
 
 Câu 64. Cấu trúc nằm ở đầu mũi tên trên hình ảnh đại tràng sau là.
    (Hình: img/b06-64.jpg)
@@ -1788,6 +1840,7 @@ Câu 9. Niệu quản được chia thành các đoạn nào sau đây:
    B. Đoạn bụng, đoạn chậu, đoạn chậu hông, đoạn thành
    C. Đoạn bụng, đoạn đáy chậu
    D. Đoạn bụng, đoạn chậu hông, đoạn đáy chậu
+   Lưu ý: Có tài liệu tách thêm đoạn trong thành bàng quang, nhưng B vừa ghi đoạn chậu vừa ghi đoạn chậu hông nên không đúng.
 
 Câu 10. Mô tả sau về hình thể ngoài và liên quan của bàng quang đúng:
    A. Đáy bàng quang ở phía trên
@@ -1802,10 +1855,11 @@ Câu 11. Mô tả nào sau đây về niệu quản đúng:
    D. Hai niệu quản 2 bên liên quan giống nhau
 
 Câu 12. Mô tả nào sau đây về bàng quang nữ đúng: [?]
-  *A. Mặt trên phúc mạc phủ toàn bộ
-   B. Liên quan với tử cung ở đáy bàng quang
+   A. Mặt trên phúc mạc phủ toàn bộ
+  *B. Liên quan với tử cung ở đáy bàng quang
    C. Liên quan với âm đạo ở hai mặt dưới bên
    D. Cổ là nơi hợp lại hai mặt dưới bên và mặt trên
+   Lưu ý: A cũng gần đúng vì nhiều tài liệu chỉ viết mặt trên được phúc mạc phủ; tranh cãi ở chữ 'toàn bộ'.
 
 Câu 13. Mô tả nào sau về niệu đạo nam đúng:
   *A. Chia thành 4 đoạn
@@ -1860,6 +1914,7 @@ Câu 21. Mô tả nào sau đây về các đoạn niệu đạo của nam giớ
    B. Trong lòng đoạn tiền liệt tuyến, ống dẫn tinh đổ vào các nang tiền liệt tuyến ở hai bên mào niệu đạo
    C. Đoạn trung gian của niệu đạo chọc qua cơ nâng hậu môn và cơ ngang đáy chậu sâu
   *D. Chỗ phình cuối cùng của đoạn xốp của niệu đạo là hố thuyền
+   Lưu ý: Câu A cũng gần đúng vì đoạn trước tiền liệt đi từ cổ bàng quang tới đáy tuyến tiền liệt; D rõ ràng hơn.
 
 Câu 22. Chức năng nào sau đây là chức năng ngoại tiết của thận:
   *A. Lọc máu hình thành nên nước tiểu
@@ -1917,6 +1972,7 @@ Câu 30. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh thận sau là
    B. Nhú thận
    C. Đài thận lớn
   *D. Đài thận nhỏ
+   Lưu ý: Đầu mũi tên nằm sát cả nhú thận nên dễ nhầm; hãy nhìn phần thành ống màu trắng ôm lấy nhú.
 
 Câu 31. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh thận sau là: [?]
    (Hình: img/b07-31.jpg)
@@ -1924,6 +1980,7 @@ Câu 31. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh thận sau là
    B. Động mạch thận
    C. Niệu quản
    D. Bể thận
+   Lưu ý: Hình in đen trắng nên không phân biệt được màu động mạch và tĩnh mạch; dựa vào vị trí nằm trước và kích thước lớn.
 
 Câu 32. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh cấu tạo đơn vị thận sau là:
    (Hình: img/b07-32.jpg)
@@ -1945,6 +2002,7 @@ Câu 34. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh ổ bụng sau
   *B. Động mạch thận
    C. Niệu quản
    D. Động mạch thân tạng
+   Lưu ý: Hình quá tối, không phân biệt chắc động mạch với tĩnh mạch thận; phương án A in "Tĩnh mạch thân", có lẽ là "Tĩnh mạch thận".
 
 Câu 35. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh thiết đồ bổ dọc qua chậu hông nữ sau là: [?]
    (Hình: img/b07-35.jpg)
@@ -1952,6 +2010,7 @@ Câu 35. Cấu trúc chỉ ở đầu mũi tên trên hình ảnh thiết đồ 
    B. Dây chằng rộng
   *C. Niệu quản
    D. Động mạch chậu trong
+   Lưu ý: Hình mờ, quanh đầu mũi tên có nhiều dải mạch chạy song song nên khó phân biệt với động mạch chậu trong.
 
 ============================================================
 BÀI 8: GIẢI PHẪU VÀ CHỨC NĂNG HỆ SINH DỤC
@@ -1968,6 +2027,7 @@ Câu 2. Lớp nào sau đây thuộc cấu tạo của bìu:
    B. Vách bìu
    C. Màng xơ (Áo trắng)
    D. Lưới tinh
+   Lưu ý: Vách bìu cũng thuộc bìu, nhưng là vách ngăn đôi chứ không phải một lớp.
 
 Câu 3. Mô tả đúng về tinh hoàn:
    A. Liên quan với mào tinh hoàn ở bờ trước
@@ -1998,6 +2058,7 @@ Câu 7. Cấu trúc nào sau đây thuộc cơ quan sinh dục ngoài của nam 
    B. Tuyến tiền liệt
    C. Mào tinh hoàn
   *D. Bìu
+   Lưu ý: Một số tài liệu phổ thông xếp cả tinh hoàn vào nhóm ngoài, nhưng giáo trình giải phẫu xếp tinh hoàn vào nhóm trong.
 
 Câu 8. Các cấu trúc nào sau đây thuộc cơ quan sinh dục trong của nam giới:
   *A. Tinh hoàn, mào tinh hoàn, ống dẫn tinh, ống phóng tinh, túi tinh, tuyến tiền liệt, tuyến hành niệu đạo
@@ -2010,6 +2071,7 @@ Câu 9. Mô tả đúng về tuyến tiền liệt: [?]
    B. Ôm lấy đoạn đầu của niệu đạo
    C. Eo tuyến nằm sau niệu đạo
   *D. Mặt dưới bên liên quan cơ nâng hậu môn
+   Lưu ý: Câu B cũng thường được coi là đúng vì tuyến bao quanh phần đầu niệu đạo; nếu chia niệu đạo nam 4 đoạn thì tuyến ôm đoạn thứ hai.
 
 Câu 10. Thứ tự di chuyển của tinh trùng là:
    A. Ống sinh tinh thẳng, ống sinh tinh xoắn, ống dẫn tinh
@@ -2053,11 +2115,12 @@ Câu 16. Mô tả đúng về âm đạo:
   *C. Lỗ âm đạo nằm ở tiền đình âm đạo sau lỗ niệu đạo ngoài
    D. Không có khả năng co giãn
 
-Câu 17. Mô tả đúng về buồng trứng: [?]
+Câu 17. Mô tả đúng về buồng trứng:
    A. Chỉ có chức năng sinh noãn
    B. Là tạng nằm trong phúc mạc
   *C. Nang trứng nguyên thủy nằm ở vùng vỏ
    D. Kích thước không thay đổi trong đời sống cá thể nữ kể từ khi dậy thì
+   Lưu ý: Câu B dễ gây nhầm: buồng trứng nằm trong ổ phúc mạc nhưng không được phúc mạc bọc.
 
 Câu 18. Chức năng nào sau đây là chức năng của tinh hoàn:
   *A. Sản xuất tinh trùng
@@ -2094,6 +2157,7 @@ Câu 23. Chức năng nào sau đây là chức năng của túi tinh: [?]
    B. Điều hòa quá trình cương dương
   *C. Dự trữ tinh trùng
    D. Tiết ra dịch nhầy bôi trơn trong quá trình quan hệ
+   Lưu ý: Không có phương án đúng hẳn: túi tinh thực ra tiết dịch giàu fructose cho tinh dịch, không phải nơi dự trữ tinh trùng.
 
 Câu 24. Chức năng nào sau đây là của âm đạo:
    A. Nơi xảy ra sự thụ tinh
@@ -2107,6 +2171,7 @@ Câu 25. Cấu trúc thuộc dương vật chỉ đầu mũi tên dưới hình 
    B. Thân dương vật
    C. Gốc dương vật
    D. Bao quy đầu
+   Lưu ý: Hình mờ, các nếp da ngay dưới đầu mũi tên có thể khiến nhầm với bao quy đầu.
 
 Câu 26. Cấu trúc thuộc cơ quan sinh dục nữ chỉ đầu mũi tên dưới hình ảnh sau là:
    (Hình: img/b08-26.jpg)
@@ -2122,7 +2187,7 @@ Câu 27. Cấu trúc thuộc tử cung chỉ đầu mũi tên dưới hình ản
    C. Đáy tử cung
    D. Sừng tử cung
 
-Câu 28. Cấu trúc thuộc cơ quan sinh dục nữ chỉ đầu mũi tên dưới hình ảnh sau là: [?]
+Câu 28. Cấu trúc thuộc cơ quan sinh dục nữ chỉ đầu mũi tên dưới hình ảnh sau là:
    (Hình: img/b08-28.jpg)
    A. Buồng trứng
   *B. Vòi tử cung
@@ -2156,6 +2221,7 @@ Câu 32. Cấu trúc thuộc cấu tạo vú chỉ đầu mũi tên dưới hìn
    B. Mô liên kết
   *C. Mô tuyến sữa
    D. Mô cơ
+   Lưu ý: Hình in quá nhạt, mô tuyến và mô mỡ nằm xen kẽ nên không phân biệt chắc được.
 
 Câu 33. Cấu trúc thuộc tử cung chỉ đầu mũi tên dưới hình ảnh sau là:
    (Hình: img/b08-33.jpg)
@@ -2211,6 +2277,7 @@ Câu 5. Nhân các dây thần kinh sọ nào sau đây nằm ở hành não:
    B. VIII, IX, X, XI
   *C. IX, X, XI, XII
    D. IX, X, XI
+   Lưu ý: Dây VII và VIII cũng có một phần nhân lấn xuống hành não, nhưng giáo trình cơ bản chọn IX đến XII.
 
 Câu 6. Các rễ thần kinh sống dưới đốt sống thắt lưng I được gọi là:
    A. Dây tận cùng
@@ -2290,6 +2357,7 @@ Câu 18. Bề mặt đại não được các rãnh gian thùy chia thành mấy
    B. 4
    C. 3
   *D. 6
+   Lưu ý: Số thùy tùy giáo trình: có sách đếm 4 hoặc 5; chọn 6 vì bộ đề này có nhắc cả thùy đảo và thùy viền.
 
 Câu 19. Thể gối trong và thể gối ngoài nằm ở vùng nào của đồi thị?
    A. Vùng trên đồi
@@ -2297,11 +2365,12 @@ Câu 19. Thể gối trong và thể gối ngoài nằm ở vùng nào của đ�
    C. Vùng dưới đồi
    D. Vùng hạ đồi
 
-Câu 20. Mô tả nào sau đây về hình thể ngoài của tủy sống đúng: [?]
+Câu 20. Mô tả nào sau đây về hình thể ngoài của tủy sống đúng:
    A. Chiều dài bằng chiều dài cột sống
    B. Có rãnh bên sau là nơi đi ra của rễ sau
    C. Có đường kính không thay đổi từ trên xuống dưới
   *D. Có rãnh bên trước là nơi đi ra của rễ trước
+   Lưu ý: Câu B sai ở chữ "đi ra": rễ sau là rễ cảm giác nên đi vào tủy.
 
 Câu 21. Mô tả nào sau đây về gian não đúng:
    A. Chỉ bao gồm đồi thị và các vùng quanh đồi
@@ -2370,6 +2439,7 @@ Câu 31. Cấu trúc chỉ ra trên lát cắt ngang qua tủy sống ở dướ
    B. Sừng sau
    C. Sừng bên
    D. Mép xám
+   Lưu ý: Hình đặt phía trước tủy ở bên dưới; nhận sừng trước nhờ sừng to, không chạm bề mặt tủy.
 
 Câu 32. Cấu trúc chỉ ra trên hình ảnh thân não ở dưới là:
    (Hình: img/b09-32.jpg)
@@ -2398,6 +2468,7 @@ Câu 35. Cấu trúc chỉ ra trên hình ảnh màng não ở dưới là: [?]
    B. Màng nhện
    C. Màng mềm
    D. Màng xương
+   Lưu ý: Mũi tên đè lên mép cắt của màng nên dễ nhầm với màng nhện nằm ngay bên dưới.
 
 ============================================================
 BÀI 10: CƠ QUAN THỊ GIÁC – THÍNH GIÁC
@@ -2414,6 +2485,7 @@ Câu 2. Tiền phòng là khoảng nằm giữa hai cấu trúc nào của mắt
    B. Thể thấu kính và thể thủy tinh
   *C. Giác mạc và mống mắt
    D. Mống mắt và thể thấu kính
+   Lưu ý: Phương án B in "thể thấu kính" và "thể thủy tinh", thực ra là hai tên của cùng một cấu trúc.
 
 Câu 3. Thành phần nào sau đây thuộc lớp mạch của nhãn cầu:
    A. Màng mạch, võng mạc
@@ -2426,6 +2498,7 @@ Câu 4. Số lượng cơ ngoại lai vận động cho nhãn cầu là:
    B. 7 cơ
    C. 8 cơ
   *D. 6 cơ
+   Lưu ý: Nếu tính cả cơ nâng mi trên thì có 7 cơ ngoài nhãn cầu, nhưng cơ này không vận động nhãn cầu.
 
 Câu 5. Nước mắt qua ống lệ tỵ sẽ đổ vào vị trí nào của mũi?
    A. Ngách mũi trên
@@ -2486,6 +2559,7 @@ Câu 14. Các cơ nào sau đây tham gia vận động nhãn cầu:
   *B. 2 cơ chéo, cơ nâng mi, 4 cơ thẳng
    C. Cơ nâng mi, cơ vòng mắt, 2 cơ chéo
    D. Cơ vòng mắt, cơ nâng mi
+   Lưu ý: B có thêm cơ nâng mi, vốn chỉ nâng mi chứ không vận động nhãn cầu, nhưng vẫn là phương án đúng nhất.
 
 Câu 15. Trong các mô tả sau đây về lớp xơ nhãn cầu, mô tả đúng là:
    A. Gồm củng mạc ở trước và giác mạc ở sau
@@ -2540,6 +2614,7 @@ Câu 23. Mê đạo xương bao gồm các thành phần nào sau đây?
    B. Tiền đình xương, soan nang, cầu nang
    C. Tiền đình xương, ốc tai xương, soan nang
   *D. Tiền đình xương, ốc tai xương, các ống bán khuyên xương
+   Lưu ý: Đề in phương án A và C giống hệt nhau; không ảnh hưởng đáp án vì cả hai đều sai.
 
 Câu 24. Chức năng của tai giữa là:
   *A. Dẫn truyền và điều chỉnh âm thanh
@@ -2572,6 +2647,7 @@ Câu 28. Cấu trúc chỉ ra trên hình ảnh cắt dọc qua nhãn cầu ở 
    B. Mống mắt
   *C. Giác mạc
    D. Võng mạc
+   Lưu ý: Đầu mũi tên dừng ngay trước nhãn cầu, chưa chạm hẳn; cấu trúc gần nhất là giác mạc.
 
 Câu 29. Cấu trúc chỉ ra trên hình ảnh soi đáy mắt ở dưới đây là:
    (Hình: img/b10-29.jpg)
@@ -2607,6 +2683,7 @@ Câu 33. Cấu trúc chỉ ra trên hình ảnh tai trong đầu mũi tên ở h
   *B. Xương búa
    C. Xương đe
    D. Xương bàn đạp
+   Lưu ý: Mũi tên in rất mờ, lẫn vào nền xương nên khó thấy; đề ghi 'tai trong' nhưng cả bốn phương án đều thuộc tai giữa hoặc màng nhĩ.
 
 Câu 34. Ống bán khuyên chỉ đầu mũi tên ở hình ảnh dưới đây là: [?]
    (Hình: img/b10-34.jpg)
@@ -2614,6 +2691,7 @@ Câu 34. Ống bán khuyên chỉ đầu mũi tên ở hình ảnh dưới đây
    B. Ống bán khuyên sau
   *C. Ống bán khuyên trước
    D. Ống bán khuyên ngoài
+   Lưu ý: Ống bán khuyên trước và ống bán khuyên trên là hai tên của cùng một ống nên A và C đều đúng; chọn C vì tên 'trước' đi cùng bộ ba trước, sau, ngoài.
 
 Câu 35. Cấu trúc chỉ ra trên hình ảnh tai trong ở dưới đây là:
    (Hình: img/b10-35.jpg)
@@ -2621,6 +2699,7 @@ Câu 35. Cấu trúc chỉ ra trên hình ảnh tai trong ở dưới đây là:
    B. Cầu nang
    C. Ốc tai màng
   *D. Ốc tai xương
+   Lưu ý: Hình đen trắng không ghi rõ là mê đạo xương hay màng nên dễ nhầm với ốc tai màng.
 
 ============================================================
 BÀI 11: ĐẠI CƯƠNG VỀ CƠ THỂ SỐNG VÀ HẰNG TÍNH NỘI MÔI
@@ -2673,6 +2752,7 @@ Câu 8. Hai thành phần chính cấu tạo nên nhân tế bào là: (Chọn p
    B. Màng nhân và hạch nhân
    C. Màng nhân và nhiễm sắc thể
    D. Màng nhân và nhân con
+   Lưu ý: Nhân còn có nhiễm sắc thể và hạch nhân; chọn A vì hai thứ này nằm trong dịch nhân.
 
 Câu 9. Nơi lưu giữ và truyền đạt thông tin di truyền cho thế hệ sau của tế bào là:
    A. Màng
@@ -2691,6 +2771,7 @@ Câu 11. Đặc điểm của quá trình chuyển hóa trong cơ thể là:
   *B. Rối loạn chuyển hóa gây nghĩa là rối loạn hoạt động chức năng của cơ thể
    C. Đồng hóa luôn mạnh hơn dị hóa
    D. Dị hóa là quá trình tổng hợp các chất
+   Lưu ý: Phương án B in lỗi chữ (gây nghĩa là), nên hiểu là rối loạn chuyển hóa dẫn đến rối loạn chức năng.
 
 Câu 12. Đặc điểm của quá trình đồng hoá và dị hoá trong cơ thể là:
    A. Đồng hoá có xu hướng mạnh hơn dị hoá
@@ -2817,6 +2898,7 @@ Câu 32. Gan tham gia quá trình nào sau đây?
   *B. Chuyển hóa chất dinh dưỡng
    C. Vận chuyển chất dinh dưỡng
    D. Đào thải các sản phẩm chuyển hóa
+   Lưu ý: Gan cũng góp phần đào thải qua mật, nhưng vai trò chính là chuyển hóa.
 
 Câu 33. Anh X có cuộc họp ở trong phòng kín đông người, tự nhiên thấy xuất hiện khó thở. Trước đây anh X chưa từng mắc bệnh về hô hấp. Quá trình nào sau đây rối loạn dẫn đến hiện tượng anh X thiếu oxy?
    A. Chuyển hóa khí oxy
@@ -2829,6 +2911,7 @@ Câu 34. Anh A 23 tuổi, bị bỏng nước sôi ở ngực, bụng, đưa và
   *B. Sự cân bằng nội môi
    C. Đủ dịch cho các bào quan
    D. Sự ổn định cho hệ thống bạch huyết
+   Lưu ý: Đề ghi lúc anh A lúc anh An, và cách ghi độ bỏng tùy bảng phân loại; không ảnh hưởng đáp án.
 
 Câu 35. Bé D 18 tháng tuổi, được bố mẹ đưa vào viện với lý do: sốt, nôn trớ ra thức ăn, ăn gì nôn đó, đi ngoài phân tóe nước nhiều lần/ngày, mắt trũng môi khô và ăn kém. Bé được chẩn đoán: tiêu chảy cấp mất nước B, nguyên nhân do Rotavirus. Nội môi của bé D bị rối loạn là do rối loạn quá trình:
    A. Tiếp nhận và vận chuyển nước
@@ -2889,6 +2972,7 @@ Câu 44. Biểu hiện nào ở người bị sốt là cơ chế điều hòa n
    B. Nhức đầu
   *C. Da đỏ
    D. Thở nhanh
+   Lưu ý: Thở nhanh cũng giúp thải nhiệt; chọn da đỏ vì giãn mạch da là đáp ứng thải nhiệt rõ nhất.
 
 Câu 45. Biểu hiện nào ở người bệnh mất máu cấp tính (mất máu nhanh và nhiều) là điều hòa ngược?
    A. Da xanh
@@ -2959,6 +3043,7 @@ Câu 9. Vai trò của các Protein xuyên màng là:
    B. Enzym
    C. Receptor để gắn các hormon
    D. Tham gia phản ứng miễn dịch
+   Lưu ý: Protein xuyên màng cũng có thể là receptor hoặc enzym; đề muốn chọn vai trò vận chuyển.
 
 Câu 10. Vai trò của các Protein ngoại vi là:
    A. Protein mang
@@ -2971,6 +3056,7 @@ Câu 11. Vai trò của các Protein xuyên màng là:
    B. Tham gia phản ứng miễn dịch
   *C. Protein kênh
    D. Enzym
+   Lưu ý: Protein xuyên màng cũng có thể là receptor hoặc enzym; đề muốn chọn vai trò vận chuyển.
 
 Câu 12. Đặc điểm của glucid màng tế bào là:
    A. Chỉ có ở mặt trong màng tế bào
@@ -2989,6 +3075,7 @@ Câu 14. Vai trò của các glucid của màng tế bào là:
    B. Kênh vận chuyển vật chất
   *C. Receptor để gắn các hormon
    D. Enzym
+   Lưu ý: Glucid thường là một phần của receptor (glycoprotein) chứ không tự mình làm receptor.
 
 Câu 15. Ba hình thức vận chuyển vật chất ở màng tế bào gồm:
    A. Thụ động, khuếch tán và chủ động
@@ -3139,6 +3226,7 @@ Câu 39. Chất nào sau đây vận chuyển qua màng nhanh nhất ?
    B. O₂ (trọng lượng 32 dalton)
   *C. N₂ (trọng lượng 28 dalton)
    D. CO₂ (trọng lượng 44 dalton)
+   Lưu ý: Nếu xét độ tan trong lipid thì CO₂ mới có lợi thế; đề chỉ cho trọng lượng phân tử nên chọn N₂.
 
 Câu 40. Lý do nào dẫn đến nước dễ dàng đi qua lớp lipid kép?
    A. Nước ở dạng lỏng
@@ -3152,7 +3240,7 @@ Câu 41. Lý do dẫn đến các ion không thể khuếch tán qua lớp lipid
   *C. Chúng tích điện và thường gắn thêm các phân tử nước
    D. Chúng không được cung cấp ATP để qua lớp lipid kép
 
-Câu 42. Điều gì sau đây xảy ra sẽ làm dừng quá trình khuếch tán thuận hóa ? [?]
+Câu 42. Điều gì sau đây xảy ra sẽ làm dừng quá trình khuếch tán thuận hóa ?
    A. Thiếu protein kênh
    B. Thiếu năng lượng trực tiếp từ ATP
   *C. Thiếu protein mang
@@ -3263,6 +3351,7 @@ Câu 11. Năng lượng nào sau đây trực tiếp sinh ra nhiệt năng?
    B. Năng lượng sinh công cơ học
   *C. Năng lượng sinh công hóa học
    D. Năng lượng sinh công thẩm thấu
+   Lưu ý: Công cơ học khi co cơ cũng sinh nhiều nhiệt; chưa tìm được giáo trình nêu đúng câu này.
 
 Câu 12. Dạng năng lượng nào sau đây luôn được đào thải ra khỏi cơ thể?
    A. Hóa năng
@@ -3278,9 +3367,10 @@ Câu 13. Đặc điểm quá trình chuyển hóa năng lượng trong cơ thể
 
 Câu 14. Loại năng lượng nào thiếu dẫn đến mệt mỏi khi chúng ta đói? [?]
    A. Nhiệt năng
-  *B. Động năng
+   B. Động năng
    C. Điện năng
-   D. Hóa năng
+  *D. Hóa năng
+   Lưu ý: Có thể phân vân động năng vì mệt là khó vận động, nhưng cái thiếu ban đầu khi đói là hóa năng từ thức ăn.
 
 Câu 15. Những hoạt động nào tiêu hao năng lượng cho sự duy trì cơ thể?
    A. Chuyển hóa cơ sở, tăng trọng lượng, sinh sản
@@ -3353,6 +3443,7 @@ Câu 26. Hoạt động nào sau đây ở trẻ nhỏ cần cung cấp nhiều 
    B. Duy trì cơ thể
    C. Điều hòa thân nhiệt
    D. Tiêu hóa thức ăn
+   Lưu ý: Theo số liệu FAO, năng lượng để duy trì cơ thể thật ra nhiều hơn năng lượng để lớn (nghiêng về B); chọn A là theo ý đề nhấn mạnh trẻ đang phát triển.
 
 Câu 27. Ở người cao tuổi, năng lượng tiêu hao trong một ngày chủ yếu là để:
    A. Phát triển cơ thể
@@ -3365,12 +3456,14 @@ Câu 28. Trường hợp nào sau đây gây tiêu hao năng lượng cho sinh s
   *B. Tăng số lượng hồng cầu
    C. Tăng lưu lượng tuần hoàn
    D. Tăng thông khí hô hấp
+   Lưu ý: Nếu hiểu sinh sản là mang thai thì C, D cũng hợp lý; ở đây hiểu là sinh sản tế bào.
 
 Câu 29. Trường hợp nào sau đây gây tiêu hao năng lượng cho sinh sản ? [?]
    A. Tóc dài ra
    B. Tóc bóng lên
   *C. Tóc mọc lên
    D. Tóc thay màu
+   Lưu ý: Đề hiểu sinh sản là tạo tế bào mới; tóc dài ra và tóc mọc lên rất gần nghĩa nhau.
 
 Câu 30. Việc huấn luyện tay nghề, để tiết kiệm năng lượng cho người lao động, phải dựa trên yếu tố:
    A. Chuyển hóa cơ sở
@@ -3389,18 +3482,21 @@ Câu 32. Cơ sở nào sau đây để xây dựng chế độ ăn cho người 
    B. Mức độ thông thạo
   *C. Cường độ vận cơ
    D. Tư thế vận cơ
+   Lưu ý: Thời gian vận cơ cũng ảnh hưởng đến khẩu phần; cường độ là yếu tố chính.
 
 Câu 33. Khi động vật ngủ đông, những hoạt động nào KHÔNG tiêu hao năng lượng của cơ thể ? (Chọn phương án trả lời đúng nhất)
    A. Hô hấp, tuần hoàn và tiêu hóa
   *B. Tiêu hóa, điều nhiệt và vận cơ
    C. Vận cơ, tuần hoàn và tiêu hóa
    D. Tuần hoàn, hô hấp và tiết niệu.
+   Lưu ý: Thực tế khi ngủ đông vẫn còn điều nhiệt ở mức thấp; B là phương án hợp lý nhất.
 
 Câu 34. Đặc điểm thân nhiệt ở người bình thường là:
    A. Đo ở tất cả mọi vị trí của cơ thể đều có trị số là 37⁰C
    B. Luôn hằng định
   *C. Cao nhất là ở máu
    D. Thấp nhất là ở gan
+   Lưu ý: Nhiều tài liệu xem gan mới là nơi nóng nhất; C đúng vì ba phương án kia sai rõ.
 
 Câu 35. Đặc điểm của thân nhiệt trung tâm là:
   *A. Ảnh hưởng trực tiếp tới tốc độ các phản ứng chuyển hóa
@@ -3443,6 +3539,7 @@ Câu 41. Nơi nào có nhiệt độ cao nhất trong cơ thể? [?]
    B. Da
   *C. Máu
    D. Gan
+   Lưu ý: Nhiều tài liệu xem gan là nơi nóng nhất; chọn máu để thống nhất với câu 34 cùng bài.
 
 Câu 42. Vị trí nào của cơ thể đo nhiệt độ hằng định nhất?
    A. Trán
@@ -3509,18 +3606,21 @@ Câu 52. Hình thức truyền nhiệt nào chịu ảnh hưởng của tốc đ
   *B. Bay hơi mồ hôi
    C. Thấm nước qua da
    D. Bay hơi nước qua hô hấp
+   Lưu ý: Truyền nhiệt đối lưu cũng tăng khi có gió; đề muốn hỏi bay hơi mồ hôi.
 
 Câu 53. Hình thức truyền nhiệt nào chịu ảnh hưởng của độ ẩm không khí ? [?]
   *A. Bay hơi mồ hôi
    B. Bức xạ nhiệt
    C. Bay hơi nước qua hô hấp
    D. Truyền nhiệt trực tiếp
+   Lưu ý: Bay hơi qua hô hấp cũng chịu ảnh hưởng của độ ẩm, nhưng rõ và quan trọng nhất là bay hơi mồ hôi.
 
 Câu 54. Trong bức xạ nhiệt, nhiệt được truyền từ vật này sang vật kia phụ thuộc vào yếu tố nào ?
    A. Khoảng cách giữa hai vật
    B. Kích thước vật nhận nhiệt
    C. Nhiệt độ vật nhận nhiệt
   *D. Màu sắc vật nhận nhiệt
+   Lưu ý: Về vật lý, nhiệt độ hai vật cũng ảnh hưởng đến bức xạ; đề nhấn mạnh màu sắc.
 
 Câu 55. Khi co cơ, 75% năng lượng sinh ra từ các phản ứng hoá học được thải ra dưới dạng:
    A. Hóa năng
@@ -3557,6 +3657,7 @@ Câu 60. Phương pháp điều nhiệt của cơ thể trong môi trường l�
    B. Giảm sinh nhiệt, tăng thải nhiệt
    C. Giảm sinh nhiệt, giảm thải nhiệt
    D. Tăng sinh nhiệt, tăng thải nhiệt.
+   Lưu ý: Trên giấy nhãn phương án in sai thành A, B, B, C; ở đây đã đánh lại A, B, C, D.
 
 Câu 61. Mồ hôi chỉ giúp thải nhiệt khi nó:
    A. Ngưng tụ trên da
@@ -3653,6 +3754,7 @@ Câu 76. Mục đích của việc mặc nhiều quần áo hoặc dùng vải x
    B. Thấm nước qua da
    C. Bức xạ
    D. Bài tiết qua mồ hôi
+   Lưu ý: Áo ấm còn làm giảm đối lưu và bức xạ, nên "bức xạ" không hoàn toàn sai; đề muốn hỏi truyền nhiệt trực tiếp.
 
 Câu 77. Hình thức thải nhiệt nào là cơ sở để dùng quạt làm mát về mùa hè?
    A. Truyền nhiệt trực tiếp
@@ -3677,6 +3779,7 @@ Câu 80. Hình thức thải nhiệt nào là cơ sở của việc chườm ấ
    B. Truyền nhiệt đối lưu
    C. Bức xạ nhiệt
    D. Bay hơi nước
+   Lưu ý: Khi lau ấm, nước bay hơi trên da cũng lấy nhiệt, nên phương án D có phần hợp lý.
 
 Câu 81. Trẻ bị hạ thân nhiệt khi đứng lâu ở khu vực có gió lùa là ví dụ về thải nhiệt bằng hình thức:
    A. Thấm nước qua da
@@ -3689,6 +3792,7 @@ Câu 82. Nhân viên y tế thường lưu ý các bà mẹ “không nên hạ 
   *B. Gây co mạch ngoại vi
    C. Làm cho trẻ ra nhiều mồ hôi
    D. Tăng nhịp hô hấp
+   Lưu ý: Chườm lạnh cũng có thể làm trẻ run cơ (A); co mạch ngoại vi là nhược điểm trực tiếp nhất.
 
 ============================================================
 BÀI 14: CẤU TẠO VÀ CHỨC NĂNG CỦA MÁU
@@ -3741,6 +3845,7 @@ Câu 8. Kết quả định lượng Hematocrit của một mẫu máu xét nghi
    B. Huyết tương chiếm 41% thể tích máu toàn phần.
    C. Các thành phần hữu hình trong máu chiếm 41% thể tích máu toàn phần
   *D. Hồng cầu chiếm 41% thể tích máu toàn phần
+   Lưu ý: Có tài liệu định nghĩa hematocrit là tỷ lệ huyết cầu nói chung, khi đó C cũng gần đúng; định nghĩa chuẩn là khối hồng cầu.
 
 Câu 9. Hình dạng của hồng cầu trưởng thành bình thường là:
    A. Hình cầu
@@ -3873,12 +3978,14 @@ Câu 30. Tế bào máu nào tích điện âm mạnh?
    B. Bạch cầu hạt
    C. Hồng cầu
    D. Bạch cầu không hạt
+   Lưu ý: Hồng cầu thực tế cũng tích điện âm; đề theo cách mô tả tiểu cầu của giáo trình.
 
 Câu 31. Những giai đoạn nào của quá trình cầm máu có tiểu cầu tham gia? (Chọn phương án trả lời đúng nhất)
   *A. Co mạch, hình thành nút tiểu cầu, đông máu
    B. Hình thành nút tiểu cầu, đông máu
    C. Hình thành nút tiểu cầu, đông máu, tan cục máu đông
    D. Co mạch, hình thành nút tiểu cầu, đông máu, tan cục máu đông
+   Lưu ý: Tiểu cầu còn làm co cục máu đông và điều hòa việc tan cục đông, nên có thể có giáo trình chọn D (cả 4 giai đoạn).
 
 Câu 32. Trường hợp nào sau đây có số lượng hồng cầu trong máu ngoại vi giảm?
    A. Nôn nhiều
@@ -3915,6 +4022,7 @@ Câu 37. Trường hợp nào sau đây có số lượng hồng cầu giảm si
    B. Người lao động nặng kéo dài
   *C. Sau ăn no
    D. Sống trên núi cao
+   Lưu ý: Trẻ vài tháng tuổi cũng có giai đoạn giảm hồng cầu sinh lý, nên A không hoàn toàn sai.
 
 Câu 38. Giảm số lượng tiểu cầu sẽ dẫn tới tình trạng:
    A. Nhiễm khuẩn
@@ -4012,7 +4120,7 @@ Câu 53. Cơ quan nào trong cơ thể đảm nhiệm chức năng sản sinh h�
    C. Hạch
   *D. Tủy xương
 
-Câu 54. Nhờ có chức năng nào sau đây mà gan tham gia quá trình sinh hồng cầu? [?]
+Câu 54. Nhờ có chức năng nào sau đây mà gan tham gia quá trình sinh hồng cầu?
    A. Tiết ra “yếu tố nội” tham gia cơ chế hấp thu vitamin B₁₂
    B. Sản xuất ra erythropoietin
   *C. Dự trữ sắt
@@ -4221,6 +4329,7 @@ Câu 88. Yếu tố nào sau đây tham gia quá trình đông máu? [?]
   *B. Tiểu cầu
    C. Bạch cầu
    D. Protein
+   Lưu ý: Phần lớn yếu tố đông máu cũng là protein, nên D có phần đúng; đề muốn hỏi tế bào tiểu cầu.
 
 Câu 89. Ion nào sau đây tham gia vào giai đoạn đông máu?
    A. Na⁺
@@ -4279,6 +4388,7 @@ Câu 3. Công thức tổng quát của glucid là:
    B. CH₃(CH₂)ₙCOOH
    C. C₆H₁₂O₆
    D. C₁₂H₂₂O₁₁
+   Lưu ý: Viết đúng nhất là Cn(H2O)m vì n và m có thể khác nhau; C là công thức riêng của glucose.
 
 Câu 4. Glucose và fructose thuộc phân loại glucid nào sau đây:
    A. Oligosaccarid.
@@ -4297,6 +4407,7 @@ Câu 6. Số phân tử đường đơn cấu tạo nên oligosaccarid:
   *B. 2-14
    C. 15-20
    D. 20-30
+   Lưu ý: Nhiều sách ghi oligosaccarid gồm 2-10 đường đơn; đề dùng mốc 2-14.
 
 Câu 7. Tỉ lệ phần trăm trọng lượng khô của thực vật là glucid:
    A. 20-30%
@@ -4386,6 +4497,7 @@ Câu 21. Sản phẩm cuối cùng của quá trình đường phân:
    A. ADP
    B. Glucose-6-phosphat
   *C. Pyruvat
+   Lưu ý: Đề chỉ in 3 phương án.
 
 Câu 22. Enzyme xúc tác cho phản ứng đầu tiên trong quá trình đường phân:
    A. Phosphofructokinase
@@ -4410,18 +4522,21 @@ Câu 25. Trong điều kiện ái khí, mỗi phân tử NADH được tạo ra 
    B. 2 ATP.
   *C. 3 ATP.
    D. 4 ATP.
+   Lưu ý: Đề dùng cách tính cũ (NADH = 3 ATP); sách mới tính NADH = 2,5 ATP nên con số thấp hơn.
 
 Câu 26. Trong quá trình oxy hoá hoàn toàn glucose ở điều kiện ái khí, số phân tử ATP được tạo ra:
    A. 32 ATP.
    B. 34 ATP.
    C. 36 ATP.
   *D. 38 ATP.
+   Lưu ý: Đề dùng cách tính cũ (NADH = 3 ATP); sách mới tính NADH = 2,5 ATP nên con số thấp hơn (glucose khoảng 30-32 ATP, trùng phương án A).
 
 Câu 27. Khi pyruvat bị oxy hoá thành acetyl CoA trong điều kiện ái khí, mỗi phân tử acetyl CoA đi vào chu trình citric sẽ tạo ra số ATP:
    A. 10 ATP.
   *B. 12 ATP.
    C. 14 ATP.
    D. 16 ATP.
+   Lưu ý: Đề dùng cách tính cũ (NADH = 3 ATP); sách mới tính NADH = 2,5 ATP nên con số thấp hơn (10 ATP, trùng phương án A).
 
 Câu 28. Số ATP được tiêu thụ trong giai đoạn đầu của đường phân:
   *A. 2 ATP
@@ -4440,6 +4555,7 @@ Câu 30. Số ATP được tạo ra khi mỗi phân tử acetyl CoA đi vào chu
   *B. 12 ATP
    C. 14 ATP
    D. 16 ATP
+   Lưu ý: Đề dùng cách tính cũ (NADH = 3 ATP); sách mới tính NADH = 2,5 ATP nên con số thấp hơn (10 ATP, trùng phương án A).
 
 Câu 31. Trong tế bào glycogen được dự trữ chủ yếu ở:
    A. Nhân tế bào.
@@ -4488,6 +4604,7 @@ Câu 38. Glycogen phosphorylase ở cơ được điều hòa bởi cơ chế: [
   *B. Cơ chế enzyme-allosteric
    C. Cơ chế hormon
    D. Cơ chế trực tiếp qua AMP
+   Lưu ý: Hormon (adrenalin) và AMP cũng điều hòa enzym này; AMP chính là chất tác động dị lập thể nên B bao quát hơn.
 
 Câu 39. Cơ quan đóng vai trò quan trọng trong việc điều hòa nồng độ glucose máu:
    A. Thận.
@@ -4524,6 +4641,7 @@ Câu 44. Hạ đường huyết là khi nồng độ glucose huyết tương có
    B. < 3,0 mmol/l.
   *C. < 4,0 mmol/l.
    D. < 5,0 mmol/l.
+   Lưu ý: Ngưỡng chuẩn là dưới 3,9 mmol/l, đề làm tròn thành 4,0.
 
 Câu 45. Trong hồng cầu, hemoglobin A1 (HbA1) bị glycosyl hoá thành HbA1c. Tỷ lệ HbA1c có đặc điểm:
    A. Ở người bình thường từ 6,5 – 8,0%.
@@ -4554,10 +4672,11 @@ BÀI 16: CHUYỂN HÓA LIPID
 ============================================================
 
 Câu 1. Lipid có cấu tạo chủ yếu là: [?]
-  *A. Acid béo.
+   A. Acid béo.
    B. Alcol.
-   C. Este của acid béo và alcol.
+  *C. Este của acid béo và alcol.
    D. Liên kết glucosid.
+   Lưu ý: A và B chỉ nêu từng thành phần; bản khoanh tay chọn A, nên hỏi lại giảng viên.
 
 Câu 2. Vitamin tan trong lipid là:
    A. Vitamin C, Vitamin A.
@@ -4666,6 +4785,7 @@ Câu 19. Lipoprotein tỷ trọng cao (HDL) được tổng hợp ở:
    B. Mạch máu.
    C. Ruột.
   *D. Gan.
+   Lưu ý: Ruột cũng tổng hợp một phần HDL, nhưng gan là chính.
 
 Câu 20. Lipoprotein là:
    A. Lipid tan trong nước
@@ -4750,6 +4870,7 @@ Câu 33. Acid béo được hoạt hóa ở đâu trước khi tham gia vào qu�
    B. Lưới nội chất.
   *C. Màng ngoài ty thể.
    D. Bộ máy Golgi.
+   Lưu ý: Acid béo còn được hoạt hóa ở lưới nội chất và một số sách ghi bào tương; giáo trình thường ghi màng ngoài ty thể.
 
 Câu 34. Glycerol được thoái hóa chủ yếu ở:
    A. Mô mỡ
@@ -4762,6 +4883,7 @@ Câu 35. Cơ quan trong cơ thể mà quá trình β-oxy hoá acid béo diễn r
    B. Mô mỡ
   *C. Gan
    D. Thận
+   Lưu ý: Cơ cũng oxy hóa rất nhiều acid béo; đề theo cách nói của giáo trình là gan.
 
 Câu 36. Sản phẩm trực tiếp của quá trình β-oxy hoá acid béo tại gan là:
    A. Pyruvat
@@ -4780,6 +4902,7 @@ Câu 38. Cơ quan có khả năng tổng hợp lipid mạnh nhất trong cơ th�
    B. Gan
   *C. Mô mỡ
    D. Thận
+   Lưu ý: Gan và mô mỡ đều tổng hợp lipid mạnh, các tài liệu chưa thống nhất nơi nào mạnh nhất ở người.
 
 Câu 39. Vai trò chính của quá trình tổng hợp phospholipid tại gan là:
    A. Dự trữ năng lượng cho gan
@@ -4822,6 +4945,7 @@ Câu 45. Số ATP được tạo ra trong quá trình thoái hoá hoàn toàn 1 
    B. 151 ATP.
    C. 146 ATP.
    D. 131 ATP.
+   Lưu ý: Đề dùng cách tính cũ (NADH = 3 ATP); sách mới tính NADH = 2,5 ATP nên con số thấp hơn (106 ATP, không có trong phương án).
 
 Câu 46. Một phân tử acid butyric (4C) sau khi trải qua quá trình β oxy hóa sẽ tạo ra bao nhiêu phân tử acetyl CoA
   *A. 2.
@@ -4834,6 +4958,7 @@ Câu 47. Số ATP được tạo ra trong quá trình thoái hoá hoàn toàn 1 
   *B. 27 ATP.
    C. 37 ATP.
    D. 47 ATP.
+   Lưu ý: Đề dùng cách tính cũ (NADH = 3 ATP); sách mới tính NADH = 2,5 ATP nên con số thấp hơn.
 
 Câu 48. Cholesterol nội sinh được tổng hợp chủ yếu ở đâu:
    A. Ruột non.
@@ -4847,7 +4972,7 @@ Câu 49. Sau bữa ăn 1-2 giờ, huyết tương đục là do sự có mặt n
    C. VLDL.
    D. HDL.
 
-Câu 50. Nguyên nhân chính gây xơ vữa động mạch [?]
+Câu 50. Nguyên nhân chính gây xơ vữa động mạch
   *A. Sự gia tăng của nồng độ lipoprotein tỷ trọng thấp (LDL) trong máu.
    B. Sự gia tăng của nồng độ lipoprotein tỷ trọng cao (HDL) trong máu.
    C. Sự giảm của nồng độ lipoprotein tỷ trọng thấp (LDL) trong máu.
@@ -4893,7 +5018,7 @@ Câu 3. Để định tính protein người ta ứng dụng một tính chất 
    C. Tính oxy hóa.
   *D. Tính hoà tan và kết tủa.
 
-Câu 4. Acid amin có tính chất lưỡng tính vì trong phân tử của chúng có các nhóm chức: [?]
+Câu 4. Acid amin có tính chất lưỡng tính vì trong phân tử của chúng có các nhóm chức:
    A. Nhóm carboxyl và nhóm hydroxyl.
   *B. Nhóm carboxyl và nhóm amin.
    C. Nhóm hydroxyl và nhóm amin.
@@ -4993,12 +5118,14 @@ Câu 20. Ure máu tăng trong các trường hợp:
   *A. Suy thận.
    B. Chế độ ăn nghèo protein.
    C. Hội chứng thận hư.
+   Lưu ý: Đề chỉ in 3 phương án.
 
 Câu 21. Điểm khác biệt chính giữa cấu trúc bậc 3 và bậc 4 của protein:
    A. Cấu trúc bậc 3 là sự sắp xếp các chuỗi polypeptid, bậc 4 là sự gấp nếp của chuỗi.
   *B. Cấu trúc bậc 3 là sự xoắn của chuỗi polypeptid, bậc 4 là tương tác giữa các chuỗi polypeptid khác nhau.
    C. Cấu trúc bậc 3 có liên kết peptid, bậc 4 không có liên kết nào.
    D. Cấu trúc bậc 3 chỉ bao gồm liên kết hydro, bậc 4 chỉ bao gồm liên kết ion.
+   Lưu ý: Chữ "xoắn" ở bậc 3 dễ nhầm với xoắn α của bậc 2; B vẫn là ý đúng nhất.
 
 Câu 22. Cấu trúc bậc 2 của protein được hình thành bởi loại liên kết nào giữa các nhóm -NH và -CO:
    A. Liên kết peptid.
@@ -5017,6 +5144,7 @@ Câu 24. Sự khác biệt giữa cấu trúc bậc 3 và bậc 4 của protein:
    B. Cấu trúc bậc 3 có một chuỗi polypeptide, bậc 4 có nhiều chuỗi polypeptide.
    C. Cấu trúc bậc 3 quyết định chức năng protein, bậc 4 chỉ liên quan đến hình dạng.
   *D. Cấu trúc bậc 3 là hình dạng không gian của một chuỗi polypeptide, bậc 4 là sự sắp xếp nhiều chuỗi polypeptide trong protein phức tạp.
+   Lưu ý: B cũng đúng, nhưng D mô tả đầy đủ hơn.
 
 Câu 25. Số tiểu đơn vị trong phân tử hemoglobin (Hb):
    A. 2 tiểu đơn vị.
@@ -5077,6 +5205,7 @@ Câu 34. Quá trình tổng hợp hem chủ yếu diễn ra ở đâu trong tế
    B. Bào tương
    C. Nhân tế bào
    D. Màng tế bào
+   Lưu ý: Tổng hợp hem diễn ra ở cả ty thể và bào tương; ty thể là nơi bắt đầu và kết thúc.
 
 Câu 35. Bilirubin tự do (gián tiếp) có những đặc điểm:
    A. Tan trong nước và không độc
@@ -5113,6 +5242,7 @@ Câu 40. Trong huyết thanh, bilirubin chủ yếu ở dạng:
   *B. Dạng tự do.
    C. Dạng kết hợp với albumin.
    D. Dạng kết hợp với lipid.
+   Lưu ý: Bilirubin tự do trong máu vốn gắn với albumin nên C cũng có lý.
 
 Câu 41. Trong trường hợp vàng da do nguyên nhân trước gan, nguyên nhân chủ yếu là:
    A. Viêm gan virus.
@@ -5128,9 +5258,10 @@ Câu 42. Ở bệnh nhân có vàng da, chất này tăng trong máu, khuếch t
 
 Câu 43. Vàng da trước gan có thể do nguyên nhân: [?]
    A. Tăng bilirubin tự do trong ung thư tụy.
-   B. Tăng bilirubin liên hợp trong tan máu di truyền.
-  *C. Tăng bilirubin toàn phần trong viêm gan.
+  *B. Tăng bilirubin liên hợp trong tan máu di truyền.
+   C. Tăng bilirubin toàn phần trong viêm gan.
    D. Tăng bilirubin liên hợp trong sỏi đường mật.
+   Lưu ý: Không phương án nào đúng hẳn: tan máu gây tăng bilirubin tự do chứ không phải liên hợp, còn viêm gan là nguyên nhân tại gan.
 
 Câu 44. Vàng da tại gan có thể do nguyên nhân:
    A. Sốt rét.
@@ -5155,6 +5286,7 @@ Câu 47. Người bệnh B, một người có tiền sử thiếu máu huyết 
   *B. Vàng da do nguyên nhân trước gan.
    C. Vàng da do nguyên nhân sau gan.
    D. Vàng da do thiếu máu huyết tán.
+   Lưu ý: D nêu bệnh cụ thể; đề hỏi nhóm nguyên nhân nên chọn B.
 
 Câu 48. Người bệnh D đến khám với triệu chứng vàng da và phân bạc màu. Xét nghiệm cho thấy bilirubin liên hợp tăng trong máu và sắc tố mật xuất hiện trong nước tiểu. Vàng da của người bệnh D có thể do nguyên nhân nào:
    A. Vàng da do nguyên nhân trước gan.
@@ -5215,6 +5347,7 @@ Câu 57. Tính biến tính của DNA xảy ra khi nhiệt độ tăng đến:
    B. 70 - 80°C.
   *C. 80 - 90°C.
    D. 90 - 100°C.
+   Lưu ý: Nhiệt độ biến tính thay đổi theo tỷ lệ G-C và nồng độ muối; các sách ghi khác nhau.
 
 Câu 58. Các base liên kết với nhau trong DNA theo nguyên tắc bổ sung như sau:
    A. A với C, G với T.
@@ -5227,6 +5360,7 @@ Câu 59. Liên kết giữa các nucleotid trong DNA là liên kết:
    B. Peptit
   *C. Phosphodieste
    D. Glycosid
+   Lưu ý: Hai mạch nối với nhau bằng liên kết hydro; câu này hỏi các nucleotid kế tiếp trong một mạch.
 
 Câu 60. Các base liên kết với nhau trong DNA theo nguyên tắc bổ sung như sau:
    A. A với C, G với T
@@ -5257,6 +5391,7 @@ Câu 64. Đoạn không phiên mã trong RNAm nằm ở:
    B. Đầu 3' và giữa đoạn mã hóa.
    C. Giữa đoạn mã hóa và đuôi poly A.
    D. Không có đoạn nào không phiên mã.
+   Lưu ý: Đề in "không phiên mã" nhưng đúng ra phải là "không dịch mã" (UTR).
 
 Câu 65. Tại bào tương, RNAm thực hiện chức năng chính:
   *A. Mang thông tin di truyền đến ribosom.
@@ -5287,9 +5422,11 @@ Câu 69. Người bệnh nam 42 tuổi, vào viện vì sưng đau ngón chân c
   *B. Tăng acid uric máu.
    C. Tăng creatinin máu.
    D. Rối loạn lipid máu.
+   Lưu ý: Đơn vị acid uric in sai: phải là µmol/l, không phải mmol/l.
 
 Câu 70. Người bệnh nam, 45 tuổi, tiền sử uống nhiều bia rượu, làm nghề nhân viên văn phòng, khám sức khỏe định kỳ của công ty. Kết quả xét nghiệm máu khi đói: Glucose: 5,8 mmol/l, Acid uric: 602 mmol/l, Ure: 6,4 mmol/L, Creatinin: 79,4 μmol/L, Triglyceride: 1,6 mmol/l, Cholesterol: 5,0 mmol/l, HDL-C: 1,1 mmol/l, LDL-C: 3,1 mmol/l. Bất thường trong kết quả xét nghiệm của người bệnh liên quan đến rối loạn chuyển hoá chất nào sau đây:
    A. Glucid.
    B. Protein.
   *C. Acid nucleic.
    D. Hemoglobin.
+   Lưu ý: Đơn vị acid uric in sai: phải là µmol/l, không phải mmol/l.

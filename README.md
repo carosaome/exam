@@ -19,10 +19,11 @@ python3 -m http.server 5178
 
 - `app.js`, `style.css`: phần dùng chung. Mỗi trang đặt cấu hình trong `window.CFG` (số câu, số phút, tiền tố lưu trữ).
 - `data.js`, `y-co-so-data.js`: câu hỏi, đáp án, giải thích. `"c":"low"` là câu nên đối chiếu giáo trình.
-- `img/`: hình của các câu giải phẫu. `y-co-so.txt`: bản text của đề Y cơ sở.
+- `y-co-so-learn.js`: 236 thẻ "Hiểu bài" (cơ chế, so sánh, tình huống, nguồn), mỗi thẻ nối với các câu hỏi liên quan.
+- `img/`: hình của các câu giải phẫu; `img/sang/` là bản tăng tương phản để thấy mũi tên. `y-co-so.txt`: bản text của đề Y cơ sở.
 
 ## Ghi chú
 
 - Chính trị: file gốc không có đáp án, đáp án do Claude tổng hợp.
-- Y cơ sở: lấy theo đáp án khoanh trên đề giấy (347 câu); câu không khoanh do Claude chọn (504 câu).
+- Y cơ sở: lấy theo đáp án khoanh trên đề giấy (347 câu); câu không khoanh do Claude chọn (504 câu). Có 7 câu khoanh được đổi sau khi trả lời lại độc lập và tra tài liệu, trang có ghi chú.
 - Điểm, câu sai và đáp án đã sửa lưu trong `localStorage` của trình duyệt, riêng cho từng môn.
